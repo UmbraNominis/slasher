@@ -1,0 +1,6065 @@
+{
+    "objects": {
+        "14": {
+            "name": "Player",
+            "translation": [
+                -2.5,
+                0.0,
+                14.1898317
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "scaling": [
+                0.9999998,
+                1.0,
+                0.9999998
+            ],
+            "components": [
+                {
+                    "type": "wasd-controls",
+                    "wasd-controls": {
+                        "lockY": true
+                    },
+                    "active": false
+                },
+                {
+                    "type": "mouse-look",
+                    "active": false
+                },
+                {
+                    "type": "continuous-movement",
+                    "continuous-movement": {
+                        "headObject": "18",
+                        "speed": 6.0
+                    }
+                }
+            ]
+        },
+        "15": {
+            "name": "FloorPlane",
+            "components": [
+                {
+                    "type": "mesh",
+                    "mesh": {
+                        "mesh": "7",
+                        "material": "26"
+                    },
+                    "active": true
+                },
+                {
+                    "type": "collision",
+                    "collision": {
+                        "collider": "aabb",
+                        "aabb": {
+                            "extents": [
+                                19.6000003,
+                                0.0,
+                                21.7000007
+                            ]
+                        },
+                        "groups": 6
+                    }
+                }
+            ],
+            "translation": [
+                0.0,
+                0.0107862,
+                -6.539422
+            ],
+            "rotation": [
+                -0.7072563,
+                0.0,
+                0.0,
+                0.7069571
+            ],
+            "scaling": [
+                19.4301605,
+                21.3932075,
+                3.9999997
+            ]
+        },
+        "17": {
+            "name": "NonVrCamera",
+            "parent": "205",
+            "components": [
+                {
+                    "type": "view"
+                },
+                {
+                    "type": "mouse-look"
+                },
+                {
+                    "type": "cursor",
+                    "cursor": {
+                        "collisionGroup": 0,
+                        "handedness": "none"
+                    }
+                },
+                {
+                    "type": "audio-listener"
+                },
+                {
+                    "type": "vr-mode-active-switch",
+                    "vr-mode-active-switch": {
+                        "activateComponents": "in non-VR"
+                    }
+                }
+            ],
+            "translation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "scaling": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        "18": {
+            "name": "EyeLeft",
+            "parent": "205",
+            "components": [
+                {
+                    "type": "view"
+                },
+                {
+                    "type": "input",
+                    "input": {
+                        "type": "eye left"
+                    }
+                }
+            ],
+            "translation": [
+                0.0,
+                0.0,
+                -2.384185791015625e-7
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "scaling": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        "19": {
+            "name": "EyeRight",
+            "parent": "205",
+            "components": [
+                {
+                    "type": "view"
+                },
+                {
+                    "type": "input",
+                    "input": {
+                        "type": "eye right"
+                    }
+                }
+            ],
+            "translation": [
+                0.0,
+                0.0,
+                -2.384185791015625e-7
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "scaling": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        "21": {
+            "name": "Light",
+            "components": [
+                {
+                    "type": "light",
+                    "light": {
+                        "intensity": 0.601,
+                        "type": "sun"
+                    }
+                }
+            ],
+            "translation": [
+                0.0,
+                3.0,
+                2.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "scaling": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        "53": {
+            "link": {
+                "name": "root",
+                "file": "models\\oculus-touch-v2-left.glb"
+            },
+            "parent": "130",
+            "name": "ControllerModelLeft",
+            "translation": [
+                -0.0117514,
+                0.0008869,
+                0.0161192
+            ],
+            "rotation": [
+                -0.0,
+                0.7316615,
+                0.6816681,
+                3.196286257889369e-8
+            ],
+            "scaling": [
+                0.9999998,
+                0.9999999,
+                0.9999997
+            ]
+        },
+        "54": {
+            "link": {
+                "name": "controller<root",
+                "file": "models\\oculus-touch-v2-left.glb"
+            },
+            "parent": "53",
+            "components": [
+                {
+                    "active": true
+                }
+            ]
+        },
+        "55": {
+            "link": {
+                "name": "thumbrest_pressed_max<root",
+                "file": "models\\oculus-touch-v2-left.glb"
+            },
+            "parent": "53"
+        },
+        "56": {
+            "link": {
+                "name": "thumbrest_pressed_min<root",
+                "file": "models\\oculus-touch-v2-left.glb"
+            },
+            "parent": "53"
+        },
+        "57": {
+            "link": {
+                "name": "thumbrest_pressed_value<root",
+                "file": "models\\oculus-touch-v2-left.glb"
+            },
+            "parent": "53"
+        },
+        "58": {
+            "link": {
+                "name": "x_button_pressed_max<root",
+                "file": "models\\oculus-touch-v2-left.glb"
+            },
+            "parent": "53"
+        },
+        "59": {
+            "link": {
+                "name": "x_button_pressed_min<root",
+                "file": "models\\oculus-touch-v2-left.glb"
+            },
+            "parent": "53"
+        },
+        "60": {
+            "link": {
+                "name": "x_button_pressed_value<root",
+                "file": "models\\oculus-touch-v2-left.glb"
+            },
+            "parent": "53"
+        },
+        "61": {
+            "link": {
+                "name": "x_button<x_button_pressed_value<root",
+                "file": "models\\oculus-touch-v2-left.glb"
+            },
+            "parent": "60"
+        },
+        "62": {
+            "link": {
+                "name": "xr_standard_squeeze_pressed_max<root",
+                "file": "models\\oculus-touch-v2-left.glb"
+            },
+            "parent": "53"
+        },
+        "63": {
+            "link": {
+                "name": "xr_standard_squeeze_pressed_min<root",
+                "file": "models\\oculus-touch-v2-left.glb"
+            },
+            "parent": "53"
+        },
+        "64": {
+            "link": {
+                "name": "xr_standard_squeeze_pressed_value<root",
+                "file": "models\\oculus-touch-v2-left.glb"
+            },
+            "parent": "53"
+        },
+        "65": {
+            "link": {
+                "name": "squeeze<xr_standard_squeeze_pressed_value<root",
+                "file": "models\\oculus-touch-v2-left.glb"
+            },
+            "parent": "64"
+        },
+        "66": {
+            "link": {
+                "name": "xr_standard_thumbstick_pressed_max<root",
+                "file": "models\\oculus-touch-v2-left.glb"
+            },
+            "parent": "53"
+        },
+        "67": {
+            "link": {
+                "name": "xr_standard_thumbstick_pressed_min<root",
+                "file": "models\\oculus-touch-v2-left.glb"
+            },
+            "parent": "53"
+        },
+        "68": {
+            "link": {
+                "name": "xr_standard_thumbstick_pressed_value<root",
+                "file": "models\\oculus-touch-v2-left.glb"
+            },
+            "parent": "53"
+        },
+        "69": {
+            "link": {
+                "name": "xr_standard_thumbstick_xaxis_pressed_max<xr_standard_thumbstick_pressed_value<root",
+                "file": "models\\oculus-touch-v2-left.glb"
+            },
+            "parent": "68"
+        },
+        "70": {
+            "link": {
+                "name": "xr_standard_thumbstick_xaxis_pressed_min<xr_standard_thumbstick_pressed_value<root",
+                "file": "models\\oculus-touch-v2-left.glb"
+            },
+            "parent": "68"
+        },
+        "71": {
+            "link": {
+                "name": "xr_standard_thumbstick_xaxis_pressed_value<xr_standard_thumbstick_pressed_value<root",
+                "file": "models\\oculus-touch-v2-left.glb"
+            },
+            "parent": "68"
+        },
+        "72": {
+            "link": {
+                "name": "xr_standard_thumbstick_yaxis_pressed_max<xr_standard_thumbstick_xaxis_pressed_value<xr_standard_thumbstick_pressed_value<root",
+                "file": "models\\oculus-touch-v2-left.glb"
+            },
+            "parent": "71"
+        },
+        "73": {
+            "link": {
+                "name": "xr_standard_thumbstick_yaxis_pressed_min<xr_standard_thumbstick_xaxis_pressed_value<xr_standard_thumbstick_pressed_value<root",
+                "file": "models\\oculus-touch-v2-left.glb"
+            },
+            "parent": "71"
+        },
+        "74": {
+            "link": {
+                "name": "xr_standard_thumbstick_yaxis_pressed_value<xr_standard_thumbstick_xaxis_pressed_value<xr_standard_thumbstick_pressed_value<root",
+                "file": "models\\oculus-touch-v2-left.glb"
+            },
+            "parent": "71"
+        },
+        "75": {
+            "link": {
+                "name": "thumbstick<xr_standard_thumbstick_yaxis_pressed_value<xr_standard_thumbstick_xaxis_pressed_value<xr_standard_thumbstick_pressed_value<root",
+                "file": "models\\oculus-touch-v2-left.glb"
+            },
+            "parent": "74"
+        },
+        "76": {
+            "link": {
+                "name": "xr_standard_trigger_pressed_max<root",
+                "file": "models\\oculus-touch-v2-left.glb"
+            },
+            "parent": "53"
+        },
+        "77": {
+            "link": {
+                "name": "xr_standard_trigger_pressed_min<root",
+                "file": "models\\oculus-touch-v2-left.glb"
+            },
+            "parent": "53"
+        },
+        "78": {
+            "link": {
+                "name": "xr_standard_trigger_pressed_value<root",
+                "file": "models\\oculus-touch-v2-left.glb"
+            },
+            "parent": "53"
+        },
+        "79": {
+            "link": {
+                "name": "trigger<xr_standard_trigger_pressed_value<root",
+                "file": "models\\oculus-touch-v2-left.glb"
+            },
+            "parent": "78"
+        },
+        "80": {
+            "link": {
+                "name": "y_button_pressed_max<root",
+                "file": "models\\oculus-touch-v2-left.glb"
+            },
+            "parent": "53"
+        },
+        "81": {
+            "link": {
+                "name": "y_button_pressed_min<root",
+                "file": "models\\oculus-touch-v2-left.glb"
+            },
+            "parent": "53"
+        },
+        "82": {
+            "link": {
+                "name": "y_button_pressed_value<root",
+                "file": "models\\oculus-touch-v2-left.glb"
+            },
+            "parent": "53"
+        },
+        "83": {
+            "link": {
+                "name": "y_button<y_button_pressed_value<root",
+                "file": "models\\oculus-touch-v2-left.glb"
+            },
+            "parent": "82"
+        },
+        "95": {
+            "link": {
+                "name": "root",
+                "file": "models\\oculus-touch-v2-right.glb"
+            },
+            "parent": "129",
+            "name": "ControllerModelRight",
+            "translation": [
+                0.0097994,
+                -0.0006203,
+                0.0177838
+            ],
+            "rotation": [
+                -0.0,
+                0.999921,
+                -0.0125658,
+                -4.174509058429976e-7
+            ],
+            "scaling": [
+                0.9993978,
+                0.9993963,
+                1.0000015
+            ]
+        },
+        "96": {
+            "link": {
+                "name": "a_button_pressed_max<root",
+                "file": "models\\oculus-touch-v2-right.glb"
+            },
+            "parent": "95"
+        },
+        "97": {
+            "link": {
+                "name": "a_button_pressed_min<root",
+                "file": "models\\oculus-touch-v2-right.glb"
+            },
+            "parent": "95"
+        },
+        "98": {
+            "link": {
+                "name": "a_button_pressed_value<root",
+                "file": "models\\oculus-touch-v2-right.glb"
+            },
+            "parent": "95"
+        },
+        "99": {
+            "link": {
+                "name": "a_button<a_button_pressed_value<root",
+                "file": "models\\oculus-touch-v2-right.glb"
+            },
+            "parent": "98"
+        },
+        "100": {
+            "link": {
+                "name": "b_button_pressed_max<root",
+                "file": "models\\oculus-touch-v2-right.glb"
+            },
+            "parent": "95"
+        },
+        "101": {
+            "link": {
+                "name": "b_button_pressed_min<root",
+                "file": "models\\oculus-touch-v2-right.glb"
+            },
+            "parent": "95"
+        },
+        "102": {
+            "link": {
+                "name": "b_button_pressed_value<root",
+                "file": "models\\oculus-touch-v2-right.glb"
+            },
+            "parent": "95"
+        },
+        "103": {
+            "link": {
+                "name": "b_button<b_button_pressed_value<root",
+                "file": "models\\oculus-touch-v2-right.glb"
+            },
+            "parent": "102"
+        },
+        "104": {
+            "link": {
+                "name": "controller<root",
+                "file": "models\\oculus-touch-v2-right.glb"
+            },
+            "parent": "95",
+            "components": [
+                {
+                    "active": true
+                }
+            ]
+        },
+        "105": {
+            "link": {
+                "name": "thumbrest_pressed_max<root",
+                "file": "models\\oculus-touch-v2-right.glb"
+            },
+            "parent": "95"
+        },
+        "106": {
+            "link": {
+                "name": "thumbrest_pressed_min<root",
+                "file": "models\\oculus-touch-v2-right.glb"
+            },
+            "parent": "95"
+        },
+        "107": {
+            "link": {
+                "name": "thumbrest_pressed_value<root",
+                "file": "models\\oculus-touch-v2-right.glb"
+            },
+            "parent": "95"
+        },
+        "108": {
+            "link": {
+                "name": "xr_standard_squeeze_pressed_max<root",
+                "file": "models\\oculus-touch-v2-right.glb"
+            },
+            "parent": "95"
+        },
+        "109": {
+            "link": {
+                "name": "xr_standard_squeeze_pressed_min<root",
+                "file": "models\\oculus-touch-v2-right.glb"
+            },
+            "parent": "95"
+        },
+        "110": {
+            "link": {
+                "name": "xr_standard_squeeze_pressed_value<root",
+                "file": "models\\oculus-touch-v2-right.glb"
+            },
+            "parent": "95"
+        },
+        "111": {
+            "link": {
+                "name": "squeeze<xr_standard_squeeze_pressed_value<root",
+                "file": "models\\oculus-touch-v2-right.glb"
+            },
+            "parent": "110"
+        },
+        "112": {
+            "link": {
+                "name": "xr_standard_thumbstick_pressed_max<root",
+                "file": "models\\oculus-touch-v2-right.glb"
+            },
+            "parent": "95"
+        },
+        "113": {
+            "link": {
+                "name": "xr_standard_thumbstick_pressed_min<root",
+                "file": "models\\oculus-touch-v2-right.glb"
+            },
+            "parent": "95"
+        },
+        "114": {
+            "link": {
+                "name": "xr_standard_thumbstick_pressed_value<root",
+                "file": "models\\oculus-touch-v2-right.glb"
+            },
+            "parent": "95"
+        },
+        "115": {
+            "link": {
+                "name": "xr_standard_thumbstick_xaxis_pressed_max<xr_standard_thumbstick_pressed_value<root",
+                "file": "models\\oculus-touch-v2-right.glb"
+            },
+            "parent": "114"
+        },
+        "116": {
+            "link": {
+                "name": "xr_standard_thumbstick_xaxis_pressed_min<xr_standard_thumbstick_pressed_value<root",
+                "file": "models\\oculus-touch-v2-right.glb"
+            },
+            "parent": "114"
+        },
+        "117": {
+            "link": {
+                "name": "xr_standard_thumbstick_xaxis_pressed_value<xr_standard_thumbstick_pressed_value<root",
+                "file": "models\\oculus-touch-v2-right.glb"
+            },
+            "parent": "114"
+        },
+        "118": {
+            "link": {
+                "name": "xr_standard_thumbstick_yaxis_pressed_max<xr_standard_thumbstick_xaxis_pressed_value<xr_standard_thumbstick_pressed_value<root",
+                "file": "models\\oculus-touch-v2-right.glb"
+            },
+            "parent": "117"
+        },
+        "119": {
+            "link": {
+                "name": "xr_standard_thumbstick_yaxis_pressed_min<xr_standard_thumbstick_xaxis_pressed_value<xr_standard_thumbstick_pressed_value<root",
+                "file": "models\\oculus-touch-v2-right.glb"
+            },
+            "parent": "117"
+        },
+        "120": {
+            "link": {
+                "name": "xr_standard_thumbstick_yaxis_pressed_value<xr_standard_thumbstick_xaxis_pressed_value<xr_standard_thumbstick_pressed_value<root",
+                "file": "models\\oculus-touch-v2-right.glb"
+            },
+            "parent": "117"
+        },
+        "121": {
+            "link": {
+                "name": "thumbstick<xr_standard_thumbstick_yaxis_pressed_value<xr_standard_thumbstick_xaxis_pressed_value<xr_standard_thumbstick_pressed_value<root",
+                "file": "models\\oculus-touch-v2-right.glb"
+            },
+            "parent": "120"
+        },
+        "122": {
+            "link": {
+                "name": "xr_standard_trigger_pressed_max<root",
+                "file": "models\\oculus-touch-v2-right.glb"
+            },
+            "parent": "95"
+        },
+        "123": {
+            "link": {
+                "name": "xr_standard_trigger_pressed_min<root",
+                "file": "models\\oculus-touch-v2-right.glb"
+            },
+            "parent": "95"
+        },
+        "124": {
+            "link": {
+                "name": "xr_standard_trigger_pressed_value<root",
+                "file": "models\\oculus-touch-v2-right.glb"
+            },
+            "parent": "95"
+        },
+        "125": {
+            "link": {
+                "name": "trigger<xr_standard_trigger_pressed_value<root",
+                "file": "models\\oculus-touch-v2-right.glb"
+            },
+            "parent": "124"
+        },
+        "126": {
+            "name": "CursorLeft",
+            "parent": "205",
+            "components": [
+                {
+                    "type": "cursor",
+                    "cursor": {
+                        "cursorObject": "127",
+                        "collisionGroup": 0,
+                        "cursorRayObject": "209",
+                        "cursorRayScalingAxis": "y"
+                    }
+                },
+                {
+                    "type": "input",
+                    "input": {
+                        "type": "ray left"
+                    }
+                },
+                {
+                    "type": "teleport",
+                    "teleport": {
+                        "floorGroup": 2,
+                        "camRoot": "14",
+                        "cam": "17",
+                        "teleportIndicatorMeshObject": "208",
+                        "indicatorYOffset": 0.0099999,
+                        "eyeLeft": "18",
+                        "eyeRight": "19"
+                    }
+                },
+                {
+                    "type": "vr-mode-active-switch"
+                }
+            ],
+            "translation": [
+                2.384185791015625e-7,
+                1.1920928955078125e-7,
+                -2.384185791015625e-7
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "scaling": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        "127": {
+            "name": "3DCursorHitLeft",
+            "components": [
+                {
+                    "type": "mesh",
+                    "mesh": {
+                        "mesh": "9",
+                        "material": "128"
+                    }
+                }
+            ],
+            "parent": null,
+            "translation": [
+                0.0,
+                0.0388117,
+                1.5585094
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "scaling": [
+                0.0099999,
+                0.0099999,
+                0.0099999
+            ]
+        },
+        "129": {
+            "name": "ControllerRight",
+            "parent": "205",
+            "components": [
+                {
+                    "type": "input",
+                    "input": {
+                        "type": "hand right"
+                    }
+                },
+                {
+                    "type": "vr-mode-active-switch",
+                    "active": true
+                }
+            ],
+            "translation": [
+                0.1003172,
+                0.0,
+                -2.384185791015625e-7
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "scaling": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        "130": {
+            "name": "ControllerLeft",
+            "parent": "205",
+            "components": [
+                {
+                    "type": "input",
+                    "input": {
+                        "type": "hand left"
+                    }
+                },
+                {
+                    "type": "vr-mode-active-switch",
+                    "active": true
+                }
+            ],
+            "translation": [
+                -0.1002006,
+                0.0,
+                -2.384185791015625e-7
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "scaling": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        "134": {
+            "link": {
+                "name": "Armature",
+                "file": "models\\hand-left.glb"
+            },
+            "parent": "205",
+            "name": "HandLeft",
+            "components": [
+                {
+                    "type": "hand-tracking",
+                    "hand-tracking": {
+                        "handedness": "left",
+                        "handSkin": "133",
+                        "controllerToDeactivate": "130",
+                        "deactivateChildrenWithoutPose": true
+                    }
+                },
+                {
+                    "type": "vr-mode-active-switch",
+                    "active": true
+                }
+            ],
+            "translation": [
+                -0.1002006,
+                0.0,
+                -2.384185791015625e-7
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "scaling": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        "135": {
+            "link": {
+                "name": "l_handMeshNode<Armature",
+                "file": "models\\hand-left.glb"
+            },
+            "parent": "134",
+            "components": [
+                {
+                    "active": true,
+                    "mesh": {
+                        "skin": "133"
+                    }
+                }
+            ]
+        },
+        "136": {
+            "link": {
+                "name": "xr_standard_trigger_pressed_max<Armature",
+                "file": "models\\hand-left.glb"
+            },
+            "parent": "134"
+        },
+        "137": {
+            "link": {
+                "name": "xr_standard_trigger_pressed_min<Armature",
+                "file": "models\\hand-left.glb"
+            },
+            "parent": "134"
+        },
+        "138": {
+            "link": {
+                "name": "xr_standard_trigger_pressed_value<Armature",
+                "file": "models\\hand-left.glb"
+            },
+            "parent": "134"
+        },
+        "139": {
+            "link": {
+                "name": "pinky-finger-tip<Armature",
+                "file": "models\\hand-left.glb"
+            },
+            "parent": "134",
+            "skin": "133"
+        },
+        "140": {
+            "link": {
+                "name": "pinky-finger-phalanx-distal<Armature",
+                "file": "models\\hand-left.glb"
+            },
+            "parent": "134",
+            "skin": "133"
+        },
+        "141": {
+            "link": {
+                "name": "pinky-finger-phalanx-intermediate<Armature",
+                "file": "models\\hand-left.glb"
+            },
+            "parent": "134",
+            "skin": "133"
+        },
+        "142": {
+            "link": {
+                "name": "pinky-finger-phalanx-proximal<Armature",
+                "file": "models\\hand-left.glb"
+            },
+            "parent": "134",
+            "skin": "133"
+        },
+        "143": {
+            "link": {
+                "name": "pinky-finger-metacarpal<Armature",
+                "file": "models\\hand-left.glb"
+            },
+            "parent": "134",
+            "skin": "133"
+        },
+        "144": {
+            "link": {
+                "name": "ring-finger-tip<Armature",
+                "file": "models\\hand-left.glb"
+            },
+            "parent": "134",
+            "skin": "133"
+        },
+        "145": {
+            "link": {
+                "name": "ring-finger-phalanx-distal<Armature",
+                "file": "models\\hand-left.glb"
+            },
+            "parent": "134",
+            "skin": "133"
+        },
+        "146": {
+            "link": {
+                "name": "ring-finger-phalanx-intermediate<Armature",
+                "file": "models\\hand-left.glb"
+            },
+            "parent": "134",
+            "skin": "133"
+        },
+        "147": {
+            "link": {
+                "name": "ring-finger-phalanx-proximal<Armature",
+                "file": "models\\hand-left.glb"
+            },
+            "parent": "134",
+            "skin": "133"
+        },
+        "148": {
+            "link": {
+                "name": "ring-finger-metacarpal<Armature",
+                "file": "models\\hand-left.glb"
+            },
+            "parent": "134",
+            "skin": "133"
+        },
+        "149": {
+            "link": {
+                "name": "middle-finger-tip<Armature",
+                "file": "models\\hand-left.glb"
+            },
+            "parent": "134",
+            "skin": "133"
+        },
+        "150": {
+            "link": {
+                "name": "middle-finger-phalanx-distal<Armature",
+                "file": "models\\hand-left.glb"
+            },
+            "parent": "134",
+            "skin": "133"
+        },
+        "151": {
+            "link": {
+                "name": "middle-finger-phalanx-intermediate<Armature",
+                "file": "models\\hand-left.glb"
+            },
+            "parent": "134",
+            "skin": "133"
+        },
+        "152": {
+            "link": {
+                "name": "middle-finger-phalanx-proximal<Armature",
+                "file": "models\\hand-left.glb"
+            },
+            "parent": "134",
+            "skin": "133"
+        },
+        "153": {
+            "link": {
+                "name": "middle-finger-metacarpal<Armature",
+                "file": "models\\hand-left.glb"
+            },
+            "parent": "134",
+            "skin": "133"
+        },
+        "154": {
+            "link": {
+                "name": "index-finger-tip<Armature",
+                "file": "models\\hand-left.glb"
+            },
+            "parent": "134",
+            "components": [
+                {
+                    "type": "finger-cursor"
+                },
+                {
+                    "type": "collision",
+                    "collision": {
+                        "sphere": {
+                            "radius": 0.0099999
+                        },
+                        "groups": 2
+                    }
+                }
+            ],
+            "skin": "133"
+        },
+        "155": {
+            "link": {
+                "name": "index-finger-phalanx-distal<Armature",
+                "file": "models\\hand-left.glb"
+            },
+            "parent": "134",
+            "skin": "133"
+        },
+        "156": {
+            "link": {
+                "name": "index-finger-phalanx-intermediate<Armature",
+                "file": "models\\hand-left.glb"
+            },
+            "parent": "134",
+            "skin": "133"
+        },
+        "157": {
+            "link": {
+                "name": "index-finger-phalanx-proximal<Armature",
+                "file": "models\\hand-left.glb"
+            },
+            "parent": "134",
+            "skin": "133"
+        },
+        "158": {
+            "link": {
+                "name": "index-finger-metacarpal<Armature",
+                "file": "models\\hand-left.glb"
+            },
+            "parent": "134",
+            "skin": "133"
+        },
+        "159": {
+            "link": {
+                "name": "thumb-tip<Armature",
+                "file": "models\\hand-left.glb"
+            },
+            "parent": "134",
+            "skin": "133"
+        },
+        "160": {
+            "link": {
+                "name": "thumb-phalanx-distal<Armature",
+                "file": "models\\hand-left.glb"
+            },
+            "parent": "134",
+            "skin": "133"
+        },
+        "161": {
+            "link": {
+                "name": "thumb-phalanx-proximal<Armature",
+                "file": "models\\hand-left.glb"
+            },
+            "parent": "134",
+            "skin": "133"
+        },
+        "162": {
+            "link": {
+                "name": "thumb-metacarpal<Armature",
+                "file": "models\\hand-left.glb"
+            },
+            "parent": "134",
+            "skin": "133"
+        },
+        "163": {
+            "link": {
+                "name": "wrist<Armature",
+                "file": "models\\hand-left.glb"
+            },
+            "parent": "134",
+            "skin": "133"
+        },
+        "167": {
+            "link": {
+                "name": "Armature",
+                "file": "models\\hand-right.glb"
+            },
+            "parent": "205",
+            "name": "HandRight",
+            "components": [
+                {
+                    "type": "hand-tracking",
+                    "hand-tracking": {
+                        "handedness": "right",
+                        "handSkin": "166",
+                        "controllerToDeactivate": "129"
+                    },
+                    "active": true
+                },
+                {
+                    "type": "vr-mode-active-switch",
+                    "active": true
+                }
+            ],
+            "translation": [
+                0.1003172,
+                0.0,
+                -2.384185791015625e-7
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "scaling": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        "168": {
+            "link": {
+                "name": "r_handMeshNode<Armature",
+                "file": "models\\hand-right.glb"
+            },
+            "parent": "167",
+            "components": [
+                {
+                    "mesh": {
+                        "skin": "166"
+                    }
+                }
+            ]
+        },
+        "169": {
+            "link": {
+                "name": "wrist<Armature",
+                "file": "models\\hand-right.glb"
+            },
+            "parent": "167",
+            "skin": "166"
+        },
+        "170": {
+            "link": {
+                "name": "thumb-metacarpal<Armature",
+                "file": "models\\hand-right.glb"
+            },
+            "parent": "167",
+            "skin": "166"
+        },
+        "171": {
+            "link": {
+                "name": "thumb-phalanx-proximal<Armature",
+                "file": "models\\hand-right.glb"
+            },
+            "parent": "167",
+            "skin": "166"
+        },
+        "172": {
+            "link": {
+                "name": "thumb-phalanx-distal<Armature",
+                "file": "models\\hand-right.glb"
+            },
+            "parent": "167",
+            "skin": "166"
+        },
+        "173": {
+            "link": {
+                "name": "thumb-tip<Armature",
+                "file": "models\\hand-right.glb"
+            },
+            "parent": "167",
+            "skin": "166"
+        },
+        "174": {
+            "link": {
+                "name": "index-finger-metacarpal<Armature",
+                "file": "models\\hand-right.glb"
+            },
+            "parent": "167",
+            "skin": "166"
+        },
+        "175": {
+            "link": {
+                "name": "index-finger-phalanx-proximal<Armature",
+                "file": "models\\hand-right.glb"
+            },
+            "parent": "167",
+            "skin": "166"
+        },
+        "176": {
+            "link": {
+                "name": "index-finger-phalanx-intermediate<Armature",
+                "file": "models\\hand-right.glb"
+            },
+            "parent": "167",
+            "skin": "166"
+        },
+        "177": {
+            "link": {
+                "name": "index-finger-phalanx-distal<Armature",
+                "file": "models\\hand-right.glb"
+            },
+            "parent": "167",
+            "skin": "166"
+        },
+        "178": {
+            "link": {
+                "name": "index-finger-tip<Armature",
+                "file": "models\\hand-right.glb"
+            },
+            "parent": "167",
+            "components": [
+                {
+                    "type": "collision",
+                    "collision": {
+                        "sphere": {
+                            "radius": 0.0099999
+                        },
+                        "groups": 2
+                    }
+                },
+                {
+                    "type": "finger-cursor"
+                }
+            ],
+            "skin": "166"
+        },
+        "179": {
+            "link": {
+                "name": "middle-finger-metacarpal<Armature",
+                "file": "models\\hand-right.glb"
+            },
+            "parent": "167",
+            "skin": "166"
+        },
+        "180": {
+            "link": {
+                "name": "middle-finger-phalanx-proximal<Armature",
+                "file": "models\\hand-right.glb"
+            },
+            "parent": "167",
+            "skin": "166"
+        },
+        "181": {
+            "link": {
+                "name": "middle-finger-phalanx-intermediate<Armature",
+                "file": "models\\hand-right.glb"
+            },
+            "parent": "167",
+            "skin": "166"
+        },
+        "182": {
+            "link": {
+                "name": "middle-finger-phalanx-distal<Armature",
+                "file": "models\\hand-right.glb"
+            },
+            "parent": "167",
+            "skin": "166"
+        },
+        "183": {
+            "link": {
+                "name": "middle-finger-tip<Armature",
+                "file": "models\\hand-right.glb"
+            },
+            "parent": "167",
+            "skin": "166"
+        },
+        "184": {
+            "link": {
+                "name": "ring-finger-metacarpal<Armature",
+                "file": "models\\hand-right.glb"
+            },
+            "parent": "167",
+            "skin": "166"
+        },
+        "185": {
+            "link": {
+                "name": "ring-finger-phalanx-proximal<Armature",
+                "file": "models\\hand-right.glb"
+            },
+            "parent": "167",
+            "skin": "166"
+        },
+        "186": {
+            "link": {
+                "name": "ring-finger-phalanx-intermediate<Armature",
+                "file": "models\\hand-right.glb"
+            },
+            "parent": "167",
+            "skin": "166"
+        },
+        "187": {
+            "link": {
+                "name": "ring-finger-phalanx-distal<Armature",
+                "file": "models\\hand-right.glb"
+            },
+            "parent": "167",
+            "skin": "166"
+        },
+        "188": {
+            "link": {
+                "name": "ring-finger-tip<Armature",
+                "file": "models\\hand-right.glb"
+            },
+            "parent": "167",
+            "skin": "166"
+        },
+        "189": {
+            "link": {
+                "name": "pinky-finger-metacarpal<Armature",
+                "file": "models\\hand-right.glb"
+            },
+            "parent": "167",
+            "skin": "166"
+        },
+        "190": {
+            "link": {
+                "name": "pinky-finger-phalanx-proximal<Armature",
+                "file": "models\\hand-right.glb"
+            },
+            "parent": "167",
+            "skin": "166"
+        },
+        "191": {
+            "link": {
+                "name": "pinky-finger-phalanx-intermediate<Armature",
+                "file": "models\\hand-right.glb"
+            },
+            "parent": "167",
+            "skin": "166"
+        },
+        "192": {
+            "link": {
+                "name": "pinky-finger-phalanx-distal<Armature",
+                "file": "models\\hand-right.glb"
+            },
+            "parent": "167",
+            "skin": "166"
+        },
+        "193": {
+            "link": {
+                "name": "pinky-finger-tip<Armature",
+                "file": "models\\hand-right.glb"
+            },
+            "parent": "167",
+            "skin": "166"
+        },
+        "205": {
+            "name": "TrackedSpace",
+            "parent": "14",
+            "components": [
+                {
+                    "type": "player-height"
+                }
+            ],
+            "translation": [
+                0.0,
+                1.75,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "scaling": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        "208": {
+            "link": {
+                "name": "TeleportIndicator",
+                "file": "models\\teleport-indicator.glb"
+            },
+            "translation": [
+                0.0,
+                0.0099999,
+                1.3311299
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "scaling": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        "209": {
+            "name": "CursorRayLeft",
+            "parent": "126",
+            "translation": [
+                0.0,
+                0.0,
+                2.384185791015625e-7
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "scaling": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        "210": {
+            "name": "CursorRayMeshLeft",
+            "parent": "209",
+            "components": [
+                {
+                    "type": "mesh",
+                    "mesh": {
+                        "mesh": "10",
+                        "material": "128"
+                    }
+                }
+            ],
+            "translation": [
+                2.3841928964429826e-7,
+                0.0002447,
+                0.0
+            ],
+            "rotation": [
+                0.707,
+                0.0,
+                0.0,
+                0.7072135
+            ],
+            "scaling": [
+                0.0049998,
+                0.3500002,
+                0.0049999
+            ]
+        },
+        "212": {
+            "name": "CursorRight",
+            "parent": "205",
+            "components": [
+                {
+                    "type": "cursor",
+                    "cursor": {
+                        "cursorObject": "215",
+                        "collisionGroup": 0,
+                        "cursorRayObject": "213",
+                        "cursorRayScalingAxis": "y"
+                    }
+                },
+                {
+                    "type": "input",
+                    "input": {
+                        "type": "ray right"
+                    }
+                },
+                {
+                    "type": "teleport",
+                    "teleport": {
+                        "floorGroup": 2,
+                        "camRoot": "14",
+                        "cam": "17",
+                        "teleportIndicatorMeshObject": "208",
+                        "indicatorYOffset": 0.0099999,
+                        "eyeLeft": "18",
+                        "eyeRight": "19"
+                    }
+                },
+                {
+                    "type": "vr-mode-active-switch"
+                }
+            ],
+            "translation": [
+                0.0,
+                0.0,
+                -2.384185791015625e-7
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "scaling": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        "213": {
+            "name": "CursorRayRight",
+            "parent": "212",
+            "translation": [
+                0.0,
+                0.0,
+                2.384185791015625e-7
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "scaling": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        "214": {
+            "name": "CursorRayMeshRight",
+            "parent": "213",
+            "components": [
+                {
+                    "type": "mesh",
+                    "mesh": {
+                        "mesh": "10",
+                        "material": "128"
+                    }
+                }
+            ],
+            "translation": [
+                2.384185791015625e-7,
+                0.0002447,
+                0.0
+            ],
+            "rotation": [
+                0.7072796,
+                0.0,
+                0.0,
+                0.7069339
+            ],
+            "scaling": [
+                0.0049998,
+                0.3499999,
+                0.0049999
+            ]
+        },
+        "215": {
+            "name": "3DCursorHitRight",
+            "components": [
+                {
+                    "type": "mesh",
+                    "mesh": {
+                        "mesh": "9",
+                        "material": "128"
+                    }
+                }
+            ],
+            "parent": null,
+            "translation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "scaling": [
+                0.0099999,
+                0.0099999,
+                0.0099999
+            ]
+        },
+        "233": {
+            "name": "Head",
+            "parent": "205",
+            "components": [
+                {
+                    "type": "vr-mode-active-switch",
+                    "active": true
+                },
+                {
+                    "type": "audio-listener",
+                    "active": false
+                },
+                {
+                    "type": "input"
+                }
+            ]
+        },
+        "234": {
+            "name": "Sword",
+            "parent": "129",
+            "components": [
+                {
+                    "type": "mesh",
+                    "mesh": {
+                        "mesh": "234",
+                        "material": "221",
+                        "morphTargets": null
+                    }
+                },
+                {
+                    "type": "collision",
+                    "collision": {
+                        "collider": "box",
+                        "groups": 8,
+                        "box": {
+                            "extents": [
+                                0.0199999,
+                                0.0199999,
+                                0.5099999
+                            ]
+                        }
+                    }
+                },
+                {
+                    "type": "sword-hit"
+                },
+                {
+                    "type": "audio-source",
+                    "audio-source": {
+                        "src": "sfx/sword.mp3",
+                        "spatial": "hrtf",
+                        "autoplay": false,
+                        "volume": 2.0,
+                        "distanceModel": "linear"
+                    },
+                    "active": true
+                }
+            ],
+            "scaling": [
+                0.118702,
+                0.1031372,
+                0.2536222
+            ],
+            "translation": [
+                0.0000871,
+                -0.0443121,
+                -0.0763846
+            ],
+            "rotation": [
+                0.7244156,
+                0.6348931,
+                0.2019902,
+                -0.17701
+            ]
+        },
+        "235": {
+            "link": {
+                "name": "Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "265",
+            "translation": [
+                0.0,
+                0.0,
+                1.8912062671461177e-7
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "scaling": [
+                1.0,
+                1.0,
+                1.0
+            ],
+            "components": [
+                {
+                    "originalIndex": 7,
+                    "animation": {
+                        "autoplay": true,
+                        "preview": true
+                    }
+                },
+                {
+                    "originalIndex": 8
+                }
+            ]
+        },
+        "236": {
+            "link": {
+                "name": "root<Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "235",
+            "skin": "181"
+        },
+        "237": {
+            "link": {
+                "name": "hips<root<Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "236",
+            "skin": "181"
+        },
+        "238": {
+            "link": {
+                "name": "spine<hips<root<Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "237",
+            "skin": "181"
+        },
+        "239": {
+            "link": {
+                "name": "chest<spine<hips<root<Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "238",
+            "skin": "181"
+        },
+        "240": {
+            "link": {
+                "name": "upperarm.l<chest<spine<hips<root<Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "239",
+            "skin": "181"
+        },
+        "241": {
+            "link": {
+                "name": "lowerarm.l<upperarm.l<chest<spine<hips<root<Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "240",
+            "skin": "181"
+        },
+        "242": {
+            "link": {
+                "name": "wrist.l<lowerarm.l<upperarm.l<chest<spine<hips<root<Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "241",
+            "skin": "181"
+        },
+        "243": {
+            "link": {
+                "name": "hand.l<wrist.l<lowerarm.l<upperarm.l<chest<spine<hips<root<Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "242",
+            "skin": "181"
+        },
+        "244": {
+            "link": {
+                "name": "handslot.l<hand.l<wrist.l<lowerarm.l<upperarm.l<chest<spine<hips<root<Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "243",
+            "skin": "181"
+        },
+        "245": {
+            "link": {
+                "name": "upperarm.r<chest<spine<hips<root<Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "239",
+            "skin": "181"
+        },
+        "246": {
+            "link": {
+                "name": "lowerarm.r<upperarm.r<chest<spine<hips<root<Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "245",
+            "skin": "181"
+        },
+        "247": {
+            "link": {
+                "name": "wrist.r<lowerarm.r<upperarm.r<chest<spine<hips<root<Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "246",
+            "skin": "181"
+        },
+        "248": {
+            "link": {
+                "name": "hand.r<wrist.r<lowerarm.r<upperarm.r<chest<spine<hips<root<Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "247",
+            "skin": "181"
+        },
+        "249": {
+            "link": {
+                "name": "handslot.r<hand.r<wrist.r<lowerarm.r<upperarm.r<chest<spine<hips<root<Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "248",
+            "skin": "181"
+        },
+        "250": {
+            "link": {
+                "name": "head<chest<spine<hips<root<Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "239",
+            "skin": "181"
+        },
+        "251": {
+            "link": {
+                "name": "upperleg.l<hips<root<Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "237",
+            "skin": "181"
+        },
+        "252": {
+            "link": {
+                "name": "lowerleg.l<upperleg.l<hips<root<Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "251",
+            "skin": "181"
+        },
+        "253": {
+            "link": {
+                "name": "foot.l<lowerleg.l<upperleg.l<hips<root<Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "252",
+            "skin": "181"
+        },
+        "254": {
+            "link": {
+                "name": "toes.l<foot.l<lowerleg.l<upperleg.l<hips<root<Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "253",
+            "skin": "181"
+        },
+        "255": {
+            "link": {
+                "name": "upperleg.r<hips<root<Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "237",
+            "skin": "181"
+        },
+        "256": {
+            "link": {
+                "name": "lowerleg.r<upperleg.r<hips<root<Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "255",
+            "skin": "181"
+        },
+        "257": {
+            "link": {
+                "name": "foot.r<lowerleg.r<upperleg.r<hips<root<Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "256",
+            "skin": "181"
+        },
+        "258": {
+            "link": {
+                "name": "toes.r<foot.r<lowerleg.r<upperleg.r<hips<root<Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "257",
+            "skin": "181"
+        },
+        "259": {
+            "link": {
+                "name": "Mannequin_Head",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "components": [
+                {
+                    "originalIndex": 0,
+                    "mesh": {
+                        "skin": "176"
+                    }
+                }
+            ],
+            "parent": "265",
+            "translation": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "scaling": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        "260": {
+            "link": {
+                "name": "Mannequin_ArmLeft",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "components": [
+                {
+                    "originalIndex": 0,
+                    "mesh": {
+                        "skin": "177"
+                    }
+                }
+            ],
+            "parent": "265",
+            "translation": [
+                0.0,
+                -1.2158737,
+                1.8912062671461177e-7
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "scaling": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        "261": {
+            "link": {
+                "name": "Mannequin_ArmRight",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "components": [
+                {
+                    "originalIndex": 0,
+                    "mesh": {
+                        "skin": "178"
+                    }
+                }
+            ],
+            "parent": "265",
+            "translation": [
+                0.0,
+                -1.2158737,
+                1.8912062671461177e-7
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "scaling": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        "262": {
+            "link": {
+                "name": "Mannequin_LegLeft",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "components": [
+                {
+                    "originalIndex": 0,
+                    "mesh": {
+                        "skin": "179"
+                    }
+                }
+            ],
+            "parent": "265",
+            "translation": [
+                0.0,
+                -1.2158737,
+                1.8912062671461177e-7
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "scaling": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        "263": {
+            "link": {
+                "name": "Mannequin_LegRight",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "components": [
+                {
+                    "originalIndex": 0,
+                    "mesh": {
+                        "skin": "180"
+                    }
+                }
+            ],
+            "parent": "265",
+            "translation": [
+                0.0,
+                -1.2158737,
+                1.8912062671461177e-7
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "scaling": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        "264": {
+            "link": {
+                "name": "Mannequin_Body",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "components": [
+                {
+                    "originalIndex": 0,
+                    "mesh": {
+                        "skin": "181"
+                    }
+                }
+            ],
+            "parent": "265",
+            "translation": [
+                0.0,
+                -1.2158737,
+                1.8912062671461177e-7
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "scaling": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        "265": {
+            "name": "Mannequin",
+            "components": [
+                {
+                    "originalIndex": 0,
+                    "mesh": {
+                        "mesh": null,
+                        "material": "DefaultFontMaterial"
+                    }
+                },
+                {
+                    "type": "health",
+                    "health": {
+                        "maxHealth": 25
+                    }
+                },
+                {
+                    "type": "collision",
+                    "collision": {
+                        "collider": "box",
+                        "groups": 8,
+                        "box": {
+                            "extents": [
+                                0.5,
+                                2.2,
+                                0.5
+                            ]
+                        },
+                        "aabb": {
+                            "extents": [
+                                0.4,
+                                2.0999999,
+                                0.5
+                            ]
+                        }
+                    },
+                    "active": true
+                }
+            ],
+            "translation": [
+                -2.9931142,
+                1.4150973015603088e-7,
+                -3.2373595
+            ],
+            "rotation": [
+                2.1855694143368964e-8,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "scaling": [
+                1.0,
+                1.0,
+                1.0
+            ],
+            "parent": "194"
+        },
+        "16": {
+            "link": {
+                "name": "Tree_3_C_Color1",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Tree_3_C_Color1.fbx"
+            },
+            "translation": [
+                13.2098827,
+                -4.76837158203125e-7,
+                13.1247539
+            ],
+            "rotation": [
+                -0.7071068,
+                0.0,
+                0.0,
+                0.7071067
+            ],
+            "scaling": [
+                1.2155796,
+                0.9999746,
+                1.9386131
+            ],
+            "parent": "356"
+        },
+        "23": {
+            "link": {
+                "name": "Rock_3_H_Color1",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Rock_3_H_Color1.fbx"
+            },
+            "translation": [
+                -12.6391468,
+                0.7128164,
+                -2.9802322387695313e-8
+            ],
+            "rotation": [
+                -0.7071068,
+                0.0,
+                0.0,
+                0.7071067
+            ],
+            "scaling": [
+                1.0,
+                0.9999768,
+                0.9999768
+            ],
+            "components": [
+                {
+                    "originalIndex": 0,
+                    "mesh": {
+                        "material": "210"
+                    }
+                }
+            ],
+            "parent": "358"
+        },
+        "330": {
+            "link": {
+                "name": "Tree_1_A_Color1",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Tree_1_A_Color1.fbx"
+            },
+            "translation": [
+                -7.2122592,
+                -0.0000019,
+                13.0267343
+            ],
+            "rotation": [
+                -0.7071068,
+                0.0,
+                0.0,
+                0.7071067
+            ],
+            "scaling": [
+                1.9959515,
+                2.0930113,
+                3.1255121
+            ],
+            "components": [
+                {
+                    "originalIndex": 0,
+                    "mesh": {
+                        "material": "210"
+                    }
+                }
+            ],
+            "parent": "356"
+        },
+        "266": {
+            "link": {
+                "name": "Tree_2_B_Color1",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Tree_2_B_Color1.fbx"
+            },
+            "translation": [
+                15.1883859,
+                0.0,
+                0.0
+            ],
+            "rotation": [
+                -0.7071068,
+                0.0,
+                0.0,
+                0.7071067
+            ],
+            "scaling": [
+                1.0,
+                0.9999938,
+                0.9999938
+            ],
+            "components": [
+                {
+                    "originalIndex": 0,
+                    "mesh": {
+                        "material": "210"
+                    }
+                }
+            ],
+            "parent": "356"
+        },
+        "267": {
+            "link": {
+                "name": "Tree_4_B_Color1",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Tree_4_B_Color1.fbx"
+            },
+            "translation": [
+                16.533966,
+                -2.384185791015625e-7,
+                5.7088937
+            ],
+            "rotation": [
+                -0.7071068,
+                0.0,
+                0.0,
+                0.7071067
+            ],
+            "scaling": [
+                1.9540883,
+                1.8409867,
+                2.1384804
+            ],
+            "parent": "356"
+        },
+        "27": {
+            "link": {
+                "name": "Tree_Bare_1_C_Color1",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Tree_Bare_1_C_Color1.fbx"
+            },
+            "components": [
+                {
+                    "originalIndex": 0,
+                    "mesh": {
+                        "material": "219"
+                    }
+                },
+                {
+                    "type": "health",
+                    "health": {
+                        "maxHealth": 25
+                    }
+                },
+                {
+                    "type": "collision",
+                    "collision": {
+                        "collider": "box",
+                        "box": {
+                            "extents": [
+                                0.2,
+                                0.3,
+                                1.5
+                            ]
+                        },
+                        "groups": 8
+                    }
+                }
+            ],
+            "parent": "359",
+            "translation": [
+                5.6421518,
+                1.1920928955078125e-7,
+                3.0967941
+            ],
+            "rotation": [
+                -0.7071068,
+                0.0,
+                0.0,
+                0.7071067
+            ],
+            "scaling": [
+                0.4125325,
+                0.5121191,
+                0.3886155
+            ],
+            "name": "Tree_Breakable"
+        },
+        "268": {
+            "link": {
+                "name": "Rock_3_R_Color1",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Rock_3_R_Color1.fbx"
+            },
+            "translation": [
+                0.0,
+                -5.4271841,
+                17.3515129
+            ],
+            "rotation": [
+                -0.7071066,
+                0.0,
+                0.0,
+                0.7071068
+            ],
+            "scaling": [
+                10.4238014,
+                1.377029,
+                8.7699041
+            ],
+            "components": [
+                {
+                    "originalIndex": 0,
+                    "mesh": {
+                        "material": "210"
+                    }
+                }
+            ],
+            "parent": "358"
+        },
+        "24": {
+            "link": {
+                "name": "Rock_3_Q_Color1",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Rock_3_Q_Color1.fbx"
+            },
+            "translation": [
+                5.6852865,
+                4.76837158203125e-7,
+                -4.7435083
+            ],
+            "rotation": [
+                -0.7071068,
+                0.0,
+                0.0,
+                0.7071067
+            ],
+            "scaling": [
+                1.0,
+                0.9999918,
+                0.9999918
+            ],
+            "components": [
+                {
+                    "originalIndex": 0,
+                    "mesh": {
+                        "material": "210"
+                    }
+                }
+            ],
+            "parent": "358"
+        },
+        "305": {
+            "link": {
+                "name": "Rock_3_P_Color1",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Rock_3_P_Color1.fbx"
+            },
+            "translation": [
+                -5.0903244,
+                0.0,
+                0.0
+            ],
+            "rotation": [
+                -0.7071068,
+                0.0,
+                0.0,
+                0.7071067
+            ],
+            "scaling": [
+                1.0,
+                0.999996,
+                0.999996
+            ],
+            "components": [
+                {
+                    "originalIndex": 0,
+                    "mesh": {
+                        "material": "210"
+                    }
+                }
+            ],
+            "parent": "358"
+        },
+        "306": {
+            "link": {
+                "name": "Rock_3_P_Color1",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Rock_3_P_Color1.fbx"
+            },
+            "translation": [
+                0.0,
+                0.9676301,
+                -5.6075553
+            ],
+            "rotation": [
+                -0.7071068,
+                0.0,
+                0.0,
+                0.7071067
+            ],
+            "scaling": [
+                1.0,
+                0.9999869,
+                0.9999869
+            ],
+            "components": [
+                {
+                    "originalIndex": 0,
+                    "mesh": {
+                        "material": "210"
+                    }
+                }
+            ],
+            "parent": "358"
+        },
+        "307": {
+            "link": {
+                "name": "Rock_3_R_Color1",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Rock_3_R_Color1.fbx"
+            },
+            "translation": [
+                -30.3189811,
+                -5.4264698,
+                2.3316154
+            ],
+            "rotation": [
+                0.499993,
+                0.5000102,
+                -0.4999972,
+                0.4999994
+            ],
+            "scaling": [
+                15.4034032,
+                6.4561557,
+                7.6135406
+            ],
+            "components": [
+                {
+                    "originalIndex": 0,
+                    "mesh": {
+                        "material": "210"
+                    }
+                }
+            ],
+            "parent": "358"
+        },
+        "332": {
+            "link": {
+                "name": "Rock_3_R_Color1",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Rock_3_R_Color1.fbx"
+            },
+            "translation": [
+                31.8736763,
+                -11.3747615,
+                -3.8975262
+            ],
+            "rotation": [
+                0.4999929,
+                0.5000104,
+                -0.4999967,
+                0.4999998
+            ],
+            "scaling": [
+                16.2783298,
+                6.456151,
+                13.0145206
+            ],
+            "components": [
+                {
+                    "originalIndex": 0,
+                    "mesh": {
+                        "material": "210"
+                    }
+                }
+            ],
+            "parent": "358"
+        },
+        "333": {
+            "link": {
+                "name": "Rock_3_R_Color1",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Rock_3_R_Color1.fbx"
+            },
+            "translation": [
+                0.0,
+                -7.7635078,
+                -30.2239284
+            ],
+            "rotation": [
+                -0.7071065,
+                0.0,
+                0.0,
+                0.7071069
+            ],
+            "scaling": [
+                13.9109992,
+                1.376954,
+                8.7693042
+            ],
+            "components": [
+                {
+                    "originalIndex": 0,
+                    "mesh": {
+                        "material": "210"
+                    }
+                }
+            ],
+            "parent": "358"
+        },
+        "336": {
+            "link": {
+                "name": "Tree_3_C_Color1",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Tree_3_C_Color1.fbx"
+            },
+            "translation": [
+                -4.545926,
+                -0.0000024,
+                -0.7538033
+            ],
+            "rotation": [
+                -0.7071068,
+                0.0,
+                0.0,
+                0.7071067
+            ],
+            "scaling": [
+                1.2155796,
+                0.9999555,
+                1.9385749
+            ],
+            "parent": "356"
+        },
+        "339": {
+            "link": {
+                "name": "Tree_3_C_Color1",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Tree_3_C_Color1.fbx"
+            },
+            "translation": [
+                17.3878669,
+                -0.0000038,
+                -5.1898136
+            ],
+            "rotation": [
+                -0.7071068,
+                0.0,
+                0.0,
+                0.7071067
+            ],
+            "scaling": [
+                1.2155796,
+                0.9999245,
+                1.938513
+            ],
+            "parent": "356"
+        },
+        "341": {
+            "link": {
+                "name": "Tree_3_C_Color1",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Tree_3_C_Color1.fbx"
+            },
+            "translation": [
+                13.8761234,
+                -0.0000057,
+                -16.941204
+            ],
+            "rotation": [
+                -0.7071068,
+                0.0,
+                0.0,
+                0.7071067
+            ],
+            "scaling": [
+                1.2155796,
+                0.9999043,
+                1.9384726
+            ],
+            "parent": "356"
+        },
+        "343": {
+            "link": {
+                "name": "Tree_3_C_Color1",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Tree_3_C_Color1.fbx"
+            },
+            "translation": [
+                10.0335006,
+                -0.0000057,
+                -24.8640766
+            ],
+            "rotation": [
+                -0.7071068,
+                0.0,
+                0.0,
+                0.7071067
+            ],
+            "scaling": [
+                1.2155796,
+                0.9998893,
+                1.9384428
+            ],
+            "parent": "356"
+        },
+        "345": {
+            "link": {
+                "name": "Tree_3_C_Color1",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Tree_3_C_Color1.fbx"
+            },
+            "translation": [
+                -7.9887089,
+                -0.0000057,
+                -24.8640766
+            ],
+            "rotation": [
+                -0.7071068,
+                0.0,
+                0.0,
+                0.7071067
+            ],
+            "scaling": [
+                1.2155796,
+                0.9998798,
+                1.9384241
+            ],
+            "parent": "356"
+        },
+        "346": {
+            "link": {
+                "name": "Tree_3_C_Color1",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Tree_3_C_Color1.fbx"
+            },
+            "translation": [
+                -14.9374809,
+                -0.0000076,
+                -19.0719909
+            ],
+            "rotation": [
+                -0.7071068,
+                0.0,
+                0.0,
+                0.7071067
+            ],
+            "scaling": [
+                1.2155796,
+                0.9998704,
+                1.9384056
+            ],
+            "parent": "356"
+        },
+        "338": {
+            "link": {
+                "name": "Tree_4_B_Color1",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Tree_4_B_Color1.fbx"
+            },
+            "translation": [
+                8.9580097,
+                -0.0000023,
+                -10.0243358
+            ],
+            "rotation": [
+                -0.7071068,
+                0.0,
+                0.0,
+                0.7071067
+            ],
+            "scaling": [
+                1.9540883,
+                1.8409423,
+                2.1383917
+            ],
+            "parent": "356"
+        },
+        "342": {
+            "link": {
+                "name": "Tree_4_B_Color1",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Tree_4_B_Color1.fbx"
+            },
+            "translation": [
+                16.533966,
+                9.5367431640625e-7,
+                -23.53199
+            ],
+            "rotation": [
+                -0.7071068,
+                0.0,
+                0.0,
+                0.7071067
+            ],
+            "scaling": [
+                1.9540883,
+                1.8409708,
+                2.1384487
+            ],
+            "parent": "356"
+        },
+        "344": {
+            "link": {
+                "name": "Tree_4_B_Color1",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Tree_4_B_Color1.fbx"
+            },
+            "translation": [
+                -0.26651,
+                -0.0000028,
+                -24.6524505
+            ],
+            "rotation": [
+                -0.7071068,
+                0.0,
+                0.0,
+                0.7071067
+            ],
+            "scaling": [
+                1.9540883,
+                1.8409715,
+                2.1384501
+            ],
+            "parent": "356"
+        },
+        "334": {
+            "link": {
+                "name": "Tree_1_A_Color1",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Tree_1_A_Color1.fbx"
+            },
+            "translation": [
+                2.5306515,
+                -0.0000019,
+                13.0267343
+            ],
+            "rotation": [
+                -0.7071068,
+                0.0,
+                0.0,
+                0.7071067
+            ],
+            "scaling": [
+                1.9959515,
+                2.0929903,
+                3.1254911
+            ],
+            "components": [
+                {
+                    "originalIndex": 0,
+                    "mesh": {
+                        "material": "210"
+                    }
+                }
+            ],
+            "parent": "356"
+        },
+        "337": {
+            "link": {
+                "name": "Tree_1_A_Color1",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Tree_1_A_Color1.fbx"
+            },
+            "translation": [
+                4.838375,
+                -0.0000076,
+                -17.1157798
+            ],
+            "rotation": [
+                -0.7071068,
+                0.0,
+                0.0,
+                0.7071067
+            ],
+            "scaling": [
+                1.9959515,
+                2.0929462,
+                3.125447
+            ],
+            "components": [
+                {
+                    "originalIndex": 0,
+                    "mesh": {
+                        "material": "210"
+                    }
+                }
+            ],
+            "parent": "356"
+        },
+        "335": {
+            "link": {
+                "name": "Tree_1_A_Color1",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Tree_1_A_Color1.fbx"
+            },
+            "translation": [
+                -15.1855039,
+                -0.0000057,
+                -25.8072166
+            ],
+            "rotation": [
+                -0.7071068,
+                0.0,
+                0.0,
+                0.7071067
+            ],
+            "scaling": [
+                1.9959515,
+                2.0928771,
+                3.1253778
+            ],
+            "components": [
+                {
+                    "originalIndex": 0,
+                    "mesh": {
+                        "material": "210"
+                    }
+                }
+            ],
+            "parent": "356"
+        },
+        "340": {
+            "link": {
+                "name": "Tree_1_A_Color1",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Tree_1_A_Color1.fbx"
+            },
+            "translation": [
+                -15.1855039,
+                -0.0000076,
+                -8.904231
+            ],
+            "rotation": [
+                -0.7071068,
+                0.0,
+                0.0,
+                0.7071067
+            ],
+            "scaling": [
+                1.9959515,
+                2.0928416,
+                3.1253423
+            ],
+            "components": [
+                {
+                    "originalIndex": 0,
+                    "mesh": {
+                        "material": "210"
+                    }
+                }
+            ],
+            "parent": "356"
+        },
+        "354": {
+            "link": {
+                "name": "Tree_4_B_Color1",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Tree_4_B_Color1.fbx"
+            },
+            "translation": [
+                -15.6324329,
+                -2.384185791015625e-7,
+                5.7088937
+            ],
+            "rotation": [
+                -0.7071068,
+                0.0,
+                0.0,
+                0.7071067
+            ],
+            "scaling": [
+                1.9540883,
+                1.8409737,
+                2.1384544
+            ],
+            "parent": "356"
+        },
+        "355": {
+            "link": {
+                "name": "Tree_3_C_Color1",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Tree_3_C_Color1.fbx"
+            },
+            "translation": [
+                -15.682825,
+                -4.76837158203125e-7,
+                13.1247539
+            ],
+            "rotation": [
+                -0.7071068,
+                0.0,
+                0.0,
+                0.7071067
+            ],
+            "scaling": [
+                1.2155796,
+                0.9999666,
+                1.938597
+            ],
+            "parent": "356"
+        },
+        "356": {
+            "name": "Trees"
+        },
+        "358": {
+            "name": "Rocks"
+        },
+        "359": {
+            "name": "Breakables"
+        },
+        "360": {
+            "link": {
+                "name": "Tree_Bare_1_C_Color1",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Tree_Bare_1_C_Color1.fbx"
+            },
+            "name": "Tree_Breakable",
+            "translation": [
+                2.5205059,
+                2.384185791015625e-7,
+                -5.7419996
+            ],
+            "rotation": [
+                -0.7071068,
+                0.0,
+                0.0,
+                0.7071067
+            ],
+            "scaling": [
+                0.9097877,
+                0.5120784,
+                0.6760824
+            ],
+            "parent": "359",
+            "components": [
+                {
+                    "originalIndex": 0,
+                    "mesh": {
+                        "material": "219"
+                    }
+                },
+                {
+                    "type": "health",
+                    "health": {
+                        "maxHealth": 25
+                    }
+                },
+                {
+                    "type": "collision",
+                    "collision": {
+                        "collider": "box",
+                        "box": {
+                            "extents": [
+                                0.2,
+                                0.3,
+                                1.5
+                            ]
+                        },
+                        "groups": 8
+                    }
+                }
+            ]
+        },
+        "361": {
+            "link": {
+                "name": "Rock_3_Q_Color1",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Rock_3_Q_Color1.fbx"
+            },
+            "translation": [
+                5.6852865,
+                0.0,
+                -0.5296561
+            ],
+            "rotation": [
+                -0.7071068,
+                0.0,
+                0.0,
+                0.7071067
+            ],
+            "scaling": [
+                1.0,
+                0.9999833,
+                0.9999833
+            ],
+            "parent": "358",
+            "components": [
+                {
+                    "originalIndex": 0,
+                    "mesh": {
+                        "material": "210"
+                    }
+                }
+            ]
+        },
+        "362": {
+            "link": {
+                "name": "Rock_3_Q_Color1",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Rock_3_Q_Color1.fbx"
+            },
+            "translation": [
+                5.6852865,
+                4.76837158203125e-7,
+                14.5524444
+            ],
+            "rotation": [
+                -0.7071068,
+                0.0,
+                0.0,
+                0.7071067
+            ],
+            "scaling": [
+                1.0,
+                0.9999808,
+                0.9999808
+            ],
+            "parent": "358",
+            "components": [
+                {
+                    "originalIndex": 0,
+                    "mesh": {
+                        "material": "210"
+                    }
+                }
+            ]
+        },
+        "363": {
+            "link": {
+                "name": "Rock_3_Q_Color1",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Rock_3_Q_Color1.fbx"
+            },
+            "translation": [
+                5.6852865,
+                0.0000019,
+                11.690874
+            ],
+            "rotation": [
+                -0.7071068,
+                0.0,
+                0.0,
+                0.7071067
+            ],
+            "scaling": [
+                1.0,
+                0.9999815,
+                0.9999815
+            ],
+            "parent": "358",
+            "components": [
+                {
+                    "originalIndex": 0,
+                    "mesh": {
+                        "material": "210"
+                    }
+                }
+            ]
+        },
+        "364": {
+            "link": {
+                "name": "Rock_3_Q_Color1",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Rock_3_Q_Color1.fbx"
+            },
+            "translation": [
+                5.6852865,
+                4.76837158203125e-7,
+                9.0637302
+            ],
+            "rotation": [
+                -0.7071068,
+                0.0,
+                0.0,
+                0.7071067
+            ],
+            "scaling": [
+                1.0,
+                0.9999808,
+                0.9999808
+            ],
+            "parent": "358",
+            "components": [
+                {
+                    "originalIndex": 0,
+                    "mesh": {
+                        "material": "210"
+                    }
+                }
+            ]
+        },
+        "365": {
+            "link": {
+                "name": "Rock_3_Q_Color1",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Rock_3_Q_Color1.fbx"
+            },
+            "translation": [
+                5.6852865,
+                -2.384185791015625e-7,
+                6.0508546
+            ],
+            "rotation": [
+                -0.7071068,
+                0.0,
+                0.0,
+                0.7071067
+            ],
+            "scaling": [
+                1.0,
+                0.999984,
+                0.999984
+            ],
+            "parent": "358",
+            "components": [
+                {
+                    "originalIndex": 0,
+                    "mesh": {
+                        "material": "210"
+                    }
+                }
+            ]
+        },
+        "366": {
+            "name": "HUD",
+            "parent": "233",
+            "translation": [
+                0.0,
+                0.0,
+                -2.0
+            ]
+        },
+        "367": {
+            "name": "ScoreText",
+            "parent": "366",
+            "components": [
+                {
+                    "type": "text",
+                    "text": {
+                        "text": "Score: 0",
+                        "alignment": "center",
+                        "material": "DefaultFontMaterial"
+                    }
+                }
+            ],
+            "translation": [
+                -1.0,
+                0.0,
+                0.0
+            ]
+        },
+        "368": {
+            "name": "TimerText",
+            "parent": "366",
+            "components": [
+                {
+                    "type": "text",
+                    "text": {
+                        "text": "Time: 60"
+                    }
+                }
+            ],
+            "translation": [
+                1.0,
+                0.0,
+                0.0
+            ]
+        },
+        "369": {
+            "name": "IntroText",
+            "parent": "366",
+            "translation": [
+                0.0,
+                -0.5,
+                0.0
+            ],
+            "components": [
+                {
+                    "type": "text",
+                    "text": {
+                        "text": "Destroy as Many Breakable Objects colored Orange\nin the Time Given\n\nPress [Trigger] to Start",
+                        "characterSpacing": 0.0,
+                        "lineSpacing": 1.0
+                    }
+                }
+            ]
+        },
+        "370": {
+            "name": "GameManager",
+            "components": [
+                {
+                    "type": "game-manager",
+                    "game-manager": {
+                        "introText": "369",
+                        "scoreText": "367",
+                        "timerText": "368"
+                    }
+                }
+            ]
+        },
+        "194": {
+            "name": "Mannequins"
+        },
+        "197": {
+            "link": {
+                "name": "Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "translation": [
+                0.0,
+                0.0,
+                1.8912062671461177e-7
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "scaling": [
+                1.0,
+                1.0,
+                1.0
+            ],
+            "parent": "402",
+            "components": [
+                {
+                    "originalIndex": 7,
+                    "animation": {
+                        "preview": false,
+                        "autoplay": true
+                    }
+                },
+                {
+                    "originalIndex": 8,
+                    "animation": {
+                        "autoplay": true,
+                        "preview": true,
+                        "retarget": true,
+                        "skin": "188"
+                    }
+                }
+            ]
+        },
+        "196": {
+            "link": {
+                "name": "root<Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "197",
+            "skin": "193"
+        },
+        "198": {
+            "link": {
+                "name": "hips<root<Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "196",
+            "skin": "193"
+        },
+        "200": {
+            "link": {
+                "name": "spine<hips<root<Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "198",
+            "skin": "193"
+        },
+        "376": {
+            "link": {
+                "name": "chest<spine<hips<root<Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "200",
+            "skin": "193"
+        },
+        "377": {
+            "link": {
+                "name": "upperarm.l<chest<spine<hips<root<Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "376",
+            "skin": "193"
+        },
+        "378": {
+            "link": {
+                "name": "lowerarm.l<upperarm.l<chest<spine<hips<root<Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "377",
+            "skin": "193"
+        },
+        "379": {
+            "link": {
+                "name": "wrist.l<lowerarm.l<upperarm.l<chest<spine<hips<root<Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "378",
+            "skin": "193"
+        },
+        "380": {
+            "link": {
+                "name": "hand.l<wrist.l<lowerarm.l<upperarm.l<chest<spine<hips<root<Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "379",
+            "skin": "193"
+        },
+        "381": {
+            "link": {
+                "name": "handslot.l<hand.l<wrist.l<lowerarm.l<upperarm.l<chest<spine<hips<root<Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "380",
+            "skin": "193"
+        },
+        "382": {
+            "link": {
+                "name": "upperarm.r<chest<spine<hips<root<Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "376",
+            "skin": "193"
+        },
+        "383": {
+            "link": {
+                "name": "lowerarm.r<upperarm.r<chest<spine<hips<root<Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "382",
+            "skin": "193"
+        },
+        "384": {
+            "link": {
+                "name": "wrist.r<lowerarm.r<upperarm.r<chest<spine<hips<root<Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "383",
+            "skin": "193"
+        },
+        "385": {
+            "link": {
+                "name": "hand.r<wrist.r<lowerarm.r<upperarm.r<chest<spine<hips<root<Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "384",
+            "skin": "193"
+        },
+        "386": {
+            "link": {
+                "name": "handslot.r<hand.r<wrist.r<lowerarm.r<upperarm.r<chest<spine<hips<root<Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "385",
+            "skin": "193"
+        },
+        "387": {
+            "link": {
+                "name": "head<chest<spine<hips<root<Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "376",
+            "skin": "193"
+        },
+        "388": {
+            "link": {
+                "name": "upperleg.l<hips<root<Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "198",
+            "skin": "193"
+        },
+        "389": {
+            "link": {
+                "name": "lowerleg.l<upperleg.l<hips<root<Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "388",
+            "skin": "193"
+        },
+        "390": {
+            "link": {
+                "name": "foot.l<lowerleg.l<upperleg.l<hips<root<Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "389",
+            "skin": "193"
+        },
+        "391": {
+            "link": {
+                "name": "toes.l<foot.l<lowerleg.l<upperleg.l<hips<root<Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "390",
+            "skin": "193"
+        },
+        "392": {
+            "link": {
+                "name": "upperleg.r<hips<root<Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "198",
+            "skin": "193"
+        },
+        "393": {
+            "link": {
+                "name": "lowerleg.r<upperleg.r<hips<root<Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "392",
+            "skin": "193"
+        },
+        "394": {
+            "link": {
+                "name": "foot.r<lowerleg.r<upperleg.r<hips<root<Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "393",
+            "skin": "193"
+        },
+        "395": {
+            "link": {
+                "name": "toes.r<foot.r<lowerleg.r<upperleg.r<hips<root<Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "parent": "394",
+            "skin": "193"
+        },
+        "396": {
+            "link": {
+                "name": "Mannequin_Head",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "translation": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "scaling": [
+                1.0,
+                1.0,
+                1.0
+            ],
+            "parent": "402",
+            "components": [
+                {
+                    "originalIndex": 0,
+                    "mesh": {
+                        "skin": "188"
+                    }
+                }
+            ]
+        },
+        "397": {
+            "link": {
+                "name": "Mannequin_ArmLeft",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "translation": [
+                0.0,
+                -1.2158737,
+                1.8912062671461177e-7
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "scaling": [
+                1.0,
+                1.0,
+                1.0
+            ],
+            "parent": "402",
+            "components": [
+                {
+                    "originalIndex": 0,
+                    "mesh": {
+                        "skin": "189"
+                    }
+                }
+            ]
+        },
+        "398": {
+            "link": {
+                "name": "Mannequin_ArmRight",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "translation": [
+                0.0,
+                -1.2158737,
+                1.8912062671461177e-7
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "scaling": [
+                1.0,
+                1.0,
+                1.0
+            ],
+            "parent": "402",
+            "components": [
+                {
+                    "originalIndex": 0,
+                    "mesh": {
+                        "skin": "190"
+                    }
+                }
+            ]
+        },
+        "399": {
+            "link": {
+                "name": "Mannequin_LegLeft",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "translation": [
+                0.0,
+                -1.2158737,
+                1.8912062671461177e-7
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "scaling": [
+                1.0,
+                1.0,
+                1.0
+            ],
+            "parent": "402",
+            "components": [
+                {
+                    "originalIndex": 0,
+                    "mesh": {
+                        "skin": "191"
+                    }
+                }
+            ]
+        },
+        "400": {
+            "link": {
+                "name": "Mannequin_LegRight",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "translation": [
+                0.0,
+                -1.2158737,
+                1.8912062671461177e-7
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "scaling": [
+                1.0,
+                1.0,
+                1.0
+            ],
+            "parent": "402",
+            "components": [
+                {
+                    "originalIndex": 0,
+                    "mesh": {
+                        "skin": "192"
+                    }
+                }
+            ]
+        },
+        "401": {
+            "link": {
+                "name": "Mannequin_Body",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "translation": [
+                0.0,
+                -1.2158737,
+                1.8912062671461177e-7
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "scaling": [
+                1.0,
+                1.0,
+                1.0
+            ],
+            "parent": "402",
+            "components": [
+                {
+                    "originalIndex": 0,
+                    "mesh": {
+                        "skin": "193"
+                    }
+                }
+            ]
+        },
+        "402": {
+            "name": "Mannequin",
+            "translation": [
+                1.0921163,
+                1.4150973015603088e-7,
+                -0.5097787
+            ],
+            "rotation": [
+                2.1855694143368964e-8,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "scaling": [
+                1.0,
+                1.0,
+                1.0
+            ],
+            "parent": "194",
+            "components": [
+                {
+                    "mesh": {
+                        "material": "DefaultFontMaterial",
+                        "mesh": null
+                    }
+                },
+                {
+                    "type": "health",
+                    "health": {
+                        "maxHealth": 25
+                    }
+                },
+                {
+                    "type": "collision",
+                    "active": true,
+                    "collision": {
+                        "collider": "box",
+                        "aabb": {
+                            "extents": [
+                                0.4,
+                                2.0999999,
+                                0.5
+                            ]
+                        },
+                        "box": {
+                            "extents": [
+                                0.5,
+                                2.2,
+                                0.5
+                            ]
+                        },
+                        "groups": 8
+                    }
+                }
+            ]
+        }
+    },
+    "meshes": {
+        "7": {
+            "link": {
+                "name": "PrimitivePlane",
+                "file": "default"
+            }
+        },
+        "8": {
+            "link": {
+                "name": "PrimitiveCube",
+                "file": "default"
+            }
+        },
+        "9": {
+            "link": {
+                "name": "PrimitiveSphere",
+                "file": "default"
+            }
+        },
+        "10": {
+            "link": {
+                "name": "PrimitiveCone",
+                "file": "default"
+            }
+        },
+        "11": {
+            "link": {
+                "name": "PrimitiveCylinder",
+                "file": "default"
+            }
+        },
+        "12": {
+            "link": {
+                "name": "PrimitiveCircle",
+                "file": "default"
+            }
+        },
+        "47": {
+            "link": {
+                "name": "controller_plyShape",
+                "file": "models\\oculus-touch-v2-left.glb"
+            }
+        },
+        "48": {
+            "link": {
+                "name": "controller_plyShape.003",
+                "file": "models\\oculus-touch-v2-left.glb"
+            }
+        },
+        "49": {
+            "link": {
+                "name": "controller_plyShape.005",
+                "file": "models\\oculus-touch-v2-left.glb"
+            }
+        },
+        "50": {
+            "link": {
+                "name": "controller_plyShape.006",
+                "file": "models\\oculus-touch-v2-left.glb"
+            }
+        },
+        "51": {
+            "link": {
+                "name": "controller_plyShape.004",
+                "file": "models\\oculus-touch-v2-left.glb"
+            }
+        },
+        "52": {
+            "link": {
+                "name": "controller_plyShape.002",
+                "file": "models\\oculus-touch-v2-left.glb"
+            }
+        },
+        "89": {
+            "link": {
+                "name": "controller_plyShape.004",
+                "file": "models\\oculus-touch-v2-right.glb"
+            }
+        },
+        "90": {
+            "link": {
+                "name": "controller_plyShape.005",
+                "file": "models\\oculus-touch-v2-right.glb"
+            }
+        },
+        "91": {
+            "link": {
+                "name": "controller_plyShape",
+                "file": "models\\oculus-touch-v2-right.glb"
+            }
+        },
+        "92": {
+            "link": {
+                "name": "controller_plyShape.002",
+                "file": "models\\oculus-touch-v2-right.glb"
+            }
+        },
+        "93": {
+            "link": {
+                "name": "controller_plyShape.003",
+                "file": "models\\oculus-touch-v2-right.glb"
+            }
+        },
+        "94": {
+            "link": {
+                "name": "controller_plyShape.001",
+                "file": "models\\oculus-touch-v2-right.glb"
+            }
+        },
+        "132": {
+            "link": {
+                "name": "Mesh",
+                "file": "models\\hand-left.glb"
+            },
+            "name": "HandLeft"
+        },
+        "165": {
+            "link": {
+                "name": "Mesh.001",
+                "file": "models\\hand-right.glb"
+            },
+            "name": "HandRight"
+        },
+        "195": {
+            "link": {
+                "name": "Cube.001",
+                "file": "models\\button.glb"
+            },
+            "name": "Button"
+        },
+        "207": {
+            "link": {
+                "name": "TeleportIndicator",
+                "file": "models\\teleport-indicator.glb"
+            }
+        },
+        "217": {
+            "link": {
+                "name": "mesh_0",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            }
+        },
+        "218": {
+            "link": {
+                "name": "mesh_1",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            }
+        },
+        "219": {
+            "link": {
+                "name": "mesh_2",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            }
+        },
+        "220": {
+            "link": {
+                "name": "mesh_3",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            }
+        },
+        "221": {
+            "link": {
+                "name": "mesh_4",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            }
+        },
+        "222": {
+            "link": {
+                "name": "mesh_5",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            }
+        },
+        "223": {
+            "link": {
+                "name": "mesh_0",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Tree_3_C_Color1.fbx"
+            }
+        },
+        "224": {
+            "link": {
+                "name": "mesh_0",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Rock_3_H_Color1.fbx"
+            }
+        },
+        "225": {
+            "link": {
+                "name": "mesh_0",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Tree_1_A_Color1.fbx"
+            }
+        },
+        "226": {
+            "link": {
+                "name": "mesh_0",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Tree_2_B_Color1.fbx"
+            }
+        },
+        "227": {
+            "link": {
+                "name": "mesh_0",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Tree_4_B_Color1.fbx"
+            }
+        },
+        "228": {
+            "link": {
+                "name": "mesh_0",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Tree_Bare_2_C_Color1.fbx"
+            }
+        },
+        "229": {
+            "link": {
+                "name": "mesh_0",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Tree_Bare_1_C_Color1.fbx"
+            }
+        },
+        "230": {
+            "link": {
+                "name": "mesh_0",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Rock_3_R_Color1.fbx"
+            }
+        },
+        "231": {
+            "link": {
+                "name": "mesh_0",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Rock_3_Q_Color1.fbx"
+            }
+        },
+        "232": {
+            "link": {
+                "name": "mesh_0",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Rock_3_P_Color1.fbx"
+            }
+        },
+        "233": {
+            "link": {
+                "name": "mesh_0",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Rock_3_O_Color1.fbx"
+            }
+        },
+        "234": {
+            "link": {
+                "name": "mesh_0",
+                "file": "static\\sword\\sword_2handed.fbx"
+            }
+        }
+    },
+    "textures": {
+        "44": {
+            "link": {
+                "name": "texture_0",
+                "file": "models\\oculus-touch-v2-left.glb"
+            }
+        },
+        "45": {
+            "link": {
+                "name": "texture_1",
+                "file": "models\\oculus-touch-v2-left.glb"
+            }
+        },
+        "86": {
+            "link": {
+                "name": "texture_0",
+                "file": "models\\oculus-touch-v2-right.glb"
+            }
+        },
+        "87": {
+            "link": {
+                "name": "texture_1",
+                "file": "models\\oculus-touch-v2-right.glb"
+            }
+        },
+        "88": {
+            "link": {
+                "name": "base_color_texture",
+                "file": "static\\fbx\\Skeleton_Minion.fbx"
+            }
+        },
+        "89": {
+            "link": {
+                "name": "skeleton_texture.png",
+                "file": "static\\texture\\skeleton_texture.png"
+            }
+        },
+        "90": {
+            "link": {
+                "name": "base_color_texture",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Tree_3_C_Color1.fbx"
+            }
+        },
+        "91": {
+            "link": {
+                "name": "forest_texture.png",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\forest_texture.png"
+            }
+        },
+        "92": {
+            "link": {
+                "name": "base_color_texture",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Rock_3_H_Color1.fbx"
+            }
+        },
+        "93": {
+            "link": {
+                "name": "base_color_texture",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Tree_1_A_Color1.fbx"
+            }
+        },
+        "94": {
+            "link": {
+                "name": "base_color_texture",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Tree_2_B_Color1.fbx"
+            }
+        },
+        "95": {
+            "link": {
+                "name": "base_color_texture",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Tree_4_B_Color1.fbx"
+            }
+        },
+        "96": {
+            "link": {
+                "name": "base_color_texture",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Tree_Bare_2_C_Color1.fbx"
+            }
+        },
+        "97": {
+            "link": {
+                "name": "base_color_texture",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Tree_Bare_1_C_Color1.fbx"
+            }
+        },
+        "98": {
+            "link": {
+                "name": "base_color_texture",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Rock_3_R_Color1.fbx"
+            }
+        },
+        "99": {
+            "link": {
+                "name": "base_color_texture",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Rock_3_Q_Color1.fbx"
+            }
+        },
+        "100": {
+            "link": {
+                "name": "base_color_texture",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Rock_3_P_Color1.fbx"
+            }
+        },
+        "101": {
+            "link": {
+                "name": "base_color_texture",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Rock_3_O_Color1.fbx"
+            }
+        },
+        "102": {
+            "link": {
+                "name": "forest_texture.png",
+                "file": "static\\KayKit Forest\\Textures\\forest_texture.png"
+            }
+        },
+        "103": {
+            "link": {
+                "name": "base_color_texture",
+                "file": "static\\sword\\sword_2handed.fbx"
+            }
+        },
+        "104": {
+            "link": {
+                "name": "knight_texture.png",
+                "file": "static\\sword\\knight_texture.png"
+            }
+        },
+        "105": {
+            "link": {
+                "name": "Sky.jpg",
+                "file": "static\\resources\\Sky.jpg"
+            }
+        }
+    },
+    "images": {
+        "42": {
+            "link": {
+                "name": "Image_0",
+                "file": "models\\oculus-touch-v2-left.glb"
+            },
+            "maxSize": [
+                1024,
+                1024
+            ]
+        },
+        "43": {
+            "link": {
+                "name": "Image_1",
+                "file": "models\\oculus-touch-v2-left.glb"
+            },
+            "maxSize": [
+                256,
+                256
+            ]
+        },
+        "84": {
+            "link": {
+                "name": "Image_0",
+                "file": "models\\oculus-touch-v2-right.glb"
+            },
+            "maxSize": [
+                1024,
+                1024
+            ]
+        },
+        "85": {
+            "link": {
+                "name": "Image_1",
+                "file": "models\\oculus-touch-v2-right.glb"
+            },
+            "maxSize": [
+                256,
+                256
+            ]
+        },
+        "86": {
+            "link": {
+                "name": "skeleton_texture.png",
+                "file": "static\\texture\\skeleton_texture.png"
+            }
+        },
+        "87": {
+            "link": {
+                "name": "forest_texture.png",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\forest_texture.png"
+            }
+        },
+        "88": {
+            "link": {
+                "name": "forest_texture.png",
+                "file": "static\\KayKit Forest\\Textures\\forest_texture.png"
+            }
+        },
+        "89": {
+            "link": {
+                "name": "knight_texture.png",
+                "file": "static\\sword\\knight_texture.png"
+            }
+        },
+        "90": {
+            "link": {
+                "name": "Sky.jpg",
+                "file": "static\\resources\\Sky.jpg"
+            }
+        }
+    },
+    "materials": {
+        "DefaultFontMaterial": {
+            "link": {
+                "name": "DefaultFontMaterial",
+                "file": "default"
+            },
+            "Text": {
+                "effectColor": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                ],
+                "font": "230"
+            },
+            "pipeline": "226"
+        },
+        "20": {
+            "name": "White",
+            "shader": "Phong",
+            "Phong": {
+                "specularColor": [
+                    9.999899930335232e-7,
+                    9.99993744699168e-7,
+                    9.999999974752427e-7,
+                    1.0
+                ],
+                "shininess": 1
+            },
+            "pipeline": "37"
+        },
+        "22": {
+            "name": "Pink",
+            "Phong": {
+                "diffuseColor": [
+                    0.9098039,
+                    0.0,
+                    0.5411764,
+                    1.0
+                ],
+                "specularColor": [
+                    9.999899930335232e-7,
+                    9.999911299019004e-7,
+                    9.999999974752427e-7,
+                    1.0
+                ],
+                "shininess": 10,
+                "ambientColor": [
+                    0.317647,
+                    0.0,
+                    0.2165777,
+                    1.0
+                ]
+            },
+            "pipeline": "37"
+        },
+        "25": {
+            "name": "Yellow",
+            "Phong": {
+                "diffuseColor": [
+                    1.0,
+                    0.8039215,
+                    0.0,
+                    1.0
+                ],
+                "specularColor": [
+                    9.999999974752427e-7,
+                    9.999899930335232e-7,
+                    9.999899930335232e-7,
+                    1.0
+                ],
+                "ambientColor": [
+                    0.3843137,
+                    0.3089579,
+                    0.0,
+                    1.0
+                ]
+            },
+            "pipeline": "37"
+        },
+        "26": {
+            "name": "Green",
+            "Phong": {
+                "diffuseColor": [
+                    0.152941,
+                    0.7882353,
+                    0.5411763,
+                    0.675
+                ],
+                "specularColor": [
+                    9.999999974752427e-7,
+                    9.999899930335232e-7,
+                    9.999899930335232e-7,
+                    0.976
+                ],
+                "ambientColor": [
+                    0.0,
+                    0.2352941,
+                    0.1437908,
+                    1.0
+                ],
+                "shininess": 0
+            },
+            "pipeline": "37"
+        },
+        "46": {
+            "link": {
+                "name": "skel_controller_materials_controllerMTL1",
+                "file": "models\\oculus-touch-v2-left.glb"
+            },
+            "name": "ControllerLeft"
+        },
+        "88": {
+            "link": {
+                "name": "skel_controller_materials_controllerMTL",
+                "file": "models\\oculus-touch-v2-right.glb"
+            },
+            "name": "ControllerRight"
+        },
+        "128": {
+            "name": "Cursor",
+            "shader": "Phong",
+            "Phong": {
+                "specularColor": [
+                    9.999899930335232e-7,
+                    9.99993744699168e-7,
+                    9.999999974752427e-7,
+                    1.0
+                ],
+                "shininess": 1
+            },
+            "pipeline": "34"
+        },
+        "131": {
+            "link": {
+                "name": "Default_Material",
+                "file": "models\\hand-left.glb"
+            },
+            "name": "HandLeft"
+        },
+        "164": {
+            "link": {
+                "name": "lambert2",
+                "file": "models\\hand-right.glb"
+            },
+            "name": "HandRight"
+        },
+        "201": {
+            "link": {
+                "name": "DefaultFontMaterial",
+                "file": "default"
+            },
+            "name": "TextAccent",
+            "Text": {
+                "color": [
+                    0.9098039,
+                    0.0,
+                    0.5411764,
+                    1.0
+                ],
+                "font": "230"
+            }
+        },
+        "202": {
+            "name": "Dark",
+            "shader": "Phong",
+            "Phong": {
+                "specularColor": [
+                    9.999899930335232e-7,
+                    9.99993744699168e-7,
+                    9.999999974752427e-7,
+                    1.0
+                ],
+                "shininess": 1,
+                "diffuseColor": [
+                    0.1686274,
+                    0.1686257,
+                    0.1686257,
+                    1.0
+                ],
+                "ambientColor": [
+                    0.0274509,
+                    0.0274507,
+                    0.0274507,
+                    1.0
+                ]
+            },
+            "pipeline": "37"
+        },
+        "203": {
+            "name": "GreenHover",
+            "Phong": {
+                "diffuseColor": [
+                    0.4894117,
+                    0.917647,
+                    0.7511102,
+                    1.0
+                ],
+                "specularColor": [
+                    9.999999974752427e-7,
+                    9.999899930335232e-7,
+                    9.999899930335232e-7,
+                    1.0
+                ],
+                "ambientColor": [
+                    0.0,
+                    0.3294117,
+                    0.2013071,
+                    1.0
+                ]
+            },
+            "pipeline": "37"
+        },
+        "206": {
+            "link": {
+                "name": "TeleportIndicator",
+                "file": "models\\teleport-indicator.glb"
+            },
+            "Phong": {
+                "diffuseColor": [
+                    0.6862745,
+                    0.6862676,
+                    0.6862676,
+                    1.0
+                ]
+            },
+            "pipeline": "34",
+            "Flat": {
+                "color": [
+                    0.8392156,
+                    0.8392072,
+                    0.8392072,
+                    1.0
+                ]
+            }
+        },
+        "207": {
+            "link": {
+                "name": "skeleton",
+                "file": "static\\fbx\\Skeleton_Minion.fbx"
+            },
+            "Phong": {
+                "diffuseTexture": "89"
+            }
+        },
+        "208": {
+            "link": {
+                "name": "Glow",
+                "file": "static\\fbx\\Skeleton_Minion.fbx"
+            }
+        },
+        "209": {
+            "link": {
+                "name": "Character_Material",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "Phong": {
+                "diffuseColor": [
+                    0.4745097,
+                    0.4354324,
+                    0.4354324,
+                    1.0
+                ],
+                "ambientColor": [
+                    0.945098,
+                    0.4601002,
+                    0.1037754,
+                    1.0
+                ]
+            }
+        },
+        "210": {
+            "link": {
+                "name": "forest",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Tree_3_C_Color1.fbx"
+            },
+            "Phong": {
+                "emissiveTexture": "91",
+                "diffuseTexture": "91"
+            }
+        },
+        "211": {
+            "link": {
+                "name": "forest",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Rock_3_H_Color1.fbx"
+            }
+        },
+        "212": {
+            "link": {
+                "name": "forest",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Tree_1_A_Color1.fbx"
+            }
+        },
+        "213": {
+            "link": {
+                "name": "forest",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Tree_2_B_Color1.fbx"
+            }
+        },
+        "214": {
+            "link": {
+                "name": "forest",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Tree_4_B_Color1.fbx"
+            },
+            "Phong": {
+                "diffuseTexture": "91"
+            }
+        },
+        "215": {
+            "link": {
+                "name": "forest",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Tree_Bare_2_C_Color1.fbx"
+            }
+        },
+        "216": {
+            "link": {
+                "name": "forest",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Tree_Bare_1_C_Color1.fbx"
+            }
+        },
+        "217": {
+            "link": {
+                "name": "forest",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Rock_3_R_Color1.fbx"
+            }
+        },
+        "218": {
+            "link": {
+                "name": "forest",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Rock_3_Q_Color1.fbx"
+            }
+        },
+        "219": {
+            "link": {
+                "name": "forest",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Rock_3_P_Color1.fbx"
+            },
+            "Phong": {
+                "diffuseTexture": "91",
+                "emissiveColor": [
+                    0.9019607,
+                    0.5049731,
+                    0.1520953,
+                    0.3490194
+                ],
+                "shininess": 11
+            }
+        },
+        "220": {
+            "link": {
+                "name": "forest",
+                "file": "static\\KayKit Forest\\Assets\\fbx\\Rock_3_O_Color1.fbx"
+            }
+        },
+        "221": {
+            "link": {
+                "name": "knight",
+                "file": "static\\sword\\sword_2handed.fbx"
+            },
+            "Phong": {
+                "diffuseTexture": "104"
+            }
+        },
+        "222": {
+            "name": "Sky",
+            "pipeline": "229",
+            "Sky": {
+                "texture": "105"
+            }
+        }
+    },
+    "shaders": {
+        "2": {
+            "link": {
+                "name": "Flat.frag",
+                "file": "default"
+            }
+        },
+        "4": {
+            "link": {
+                "name": "MeshVisualizer.frag",
+                "file": "default"
+            }
+        },
+        "5": {
+            "link": {
+                "name": "Phong.frag",
+                "file": "default"
+            }
+        },
+        "28": {
+            "link": {
+                "name": "Dynamic.vert",
+                "file": "default"
+            }
+        },
+        "30": {
+            "link": {
+                "name": "Skinning.vert",
+                "file": "default"
+            }
+        },
+        "32": {
+            "link": {
+                "name": "DistanceFieldVector.frag",
+                "file": "default"
+            }
+        },
+        "37": {
+            "link": {
+                "name": "Particle.frag",
+                "file": "default"
+            }
+        },
+        "217": {
+            "link": {
+                "name": "Background.frag",
+                "file": "default"
+            }
+        },
+        "218": {
+            "link": {
+                "name": "Depth.frag",
+                "file": "default"
+            }
+        },
+        "220": {
+            "link": {
+                "name": "FullScreenTriangle.vert",
+                "file": "default"
+            }
+        },
+        "221": {
+            "link": {
+                "name": "Physical.frag",
+                "file": "default"
+            }
+        },
+        "224": {
+            "link": {
+                "name": "Sky.frag",
+                "file": "default"
+            }
+        },
+        "225": {
+            "link": {
+                "name": "Text.frag",
+                "file": "default"
+            }
+        },
+        "227": {
+            "link": {
+                "name": "Text.vert",
+                "file": "default"
+            }
+        },
+        "228": {
+            "link": {
+                "name": "TileFeedback.frag",
+                "file": "default"
+            }
+        },
+        "250": {
+            "link": {
+                "name": "AtmosphericSky.frag",
+                "file": "default"
+            }
+        },
+        "251": {
+            "link": {
+                "name": "Color.frag",
+                "file": "default"
+            }
+        }
+    },
+    "settings": {
+        "project": {
+            "name": "Slasher",
+            "version": [
+                1,
+                5,
+                1
+            ]
+        },
+        "scripting": {
+            "components": {
+                "output": "Slasher-bundle.js"
+            },
+            "application": {
+                "output": "Slasher-app.js",
+                "bundling": "esbuild"
+            }
+        },
+        "runtime": {
+            "visualizeColliders": false,
+            "loadUncompressedImagesAsBitmap": false
+        },
+        "rendering": {
+            "hdr": {
+                "exposure": 1.5
+            },
+            "environment": {
+                "bakingMode": "sky",
+                "material": null
+            },
+            "sky": {
+                "enabled": true,
+                "material": "222"
+            }
+        },
+        "xr": {
+            "leftEyeObject": "18",
+            "rightEyeObject": "19",
+            "webxr": {
+                "optionalFeatures": {
+                    "local-floor": true
+                }
+            }
+        }
+    },
+    "animations": {
+        "1": {
+            "link": {
+                "name": "T-Pose",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            }
+        },
+        "2": {
+            "link": {
+                "name": "Death_A",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            }
+        },
+        "3": {
+            "link": {
+                "name": "Death_A_Pose",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            }
+        },
+        "4": {
+            "link": {
+                "name": "Death_B",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            }
+        },
+        "5": {
+            "link": {
+                "name": "Death_B_Pose",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            }
+        },
+        "6": {
+            "link": {
+                "name": "Hit_A",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            }
+        },
+        "7": {
+            "link": {
+                "name": "Hit_B",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            }
+        },
+        "8": {
+            "link": {
+                "name": "Idle_A",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            }
+        },
+        "9": {
+            "link": {
+                "name": "Idle_B",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            }
+        },
+        "10": {
+            "link": {
+                "name": "Interact",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            }
+        },
+        "11": {
+            "link": {
+                "name": "PickUp",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            }
+        },
+        "12": {
+            "link": {
+                "name": "Spawn_Air",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            }
+        },
+        "13": {
+            "link": {
+                "name": "Spawn_Ground",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            }
+        },
+        "14": {
+            "link": {
+                "name": "Throw",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            }
+        },
+        "15": {
+            "link": {
+                "name": "Use_Item",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            }
+        }
+    },
+    "skins": {
+        "133": {
+            "link": {
+                "name": "Armature",
+                "file": "models\\hand-left.glb"
+            },
+            "name": "HandLeftSkin",
+            "joints": [
+                "139",
+                "140",
+                "141",
+                "142",
+                "143",
+                "144",
+                "145",
+                "146",
+                "147",
+                "148",
+                "149",
+                "150",
+                "151",
+                "152",
+                "153",
+                "154",
+                "155",
+                "156",
+                "157",
+                "158",
+                "159",
+                "160",
+                "161",
+                "162",
+                "163"
+            ]
+        },
+        "166": {
+            "link": {
+                "name": "Armature",
+                "file": "models\\hand-right.glb"
+            },
+            "name": "HandRightSkin",
+            "joints": [
+                "169",
+                "170",
+                "171",
+                "172",
+                "173",
+                "174",
+                "175",
+                "176",
+                "177",
+                "178",
+                "179",
+                "180",
+                "181",
+                "182",
+                "183",
+                "184",
+                "185",
+                "186",
+                "187",
+                "188",
+                "189",
+                "190",
+                "191",
+                "192",
+                "193"
+            ]
+        },
+        "167": {
+            "link": {
+                "name": "Rig_Medium",
+                "file": "static\\fbx\\Skeleton_Minion.fbx"
+            },
+            "joints": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        "168": {
+            "link": {
+                "name": "Rig_Medium.0",
+                "file": "static\\fbx\\Skeleton_Minion.fbx"
+            },
+            "joints": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        "169": {
+            "link": {
+                "name": "Rig_Medium.1",
+                "file": "static\\fbx\\Skeleton_Minion.fbx"
+            },
+            "joints": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        "170": {
+            "link": {
+                "name": "Rig_Medium.2",
+                "file": "static\\fbx\\Skeleton_Minion.fbx"
+            },
+            "joints": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        "171": {
+            "link": {
+                "name": "Rig_Medium.3",
+                "file": "static\\fbx\\Skeleton_Minion.fbx"
+            },
+            "joints": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        "172": {
+            "link": {
+                "name": "Rig_Medium.4",
+                "file": "static\\fbx\\Skeleton_Minion.fbx"
+            },
+            "joints": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        "173": {
+            "link": {
+                "name": "Rig_Medium.5",
+                "file": "static\\fbx\\Skeleton_Minion.fbx"
+            },
+            "joints": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        "174": {
+            "link": {
+                "name": "Rig_Medium.6",
+                "file": "static\\fbx\\Skeleton_Minion.fbx"
+            },
+            "joints": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        "175": {
+            "link": {
+                "name": "Rig_Medium.7",
+                "file": "static\\fbx\\Skeleton_Minion.fbx"
+            },
+            "joints": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        "176": {
+            "link": {
+                "name": "Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "joints": [
+                "236",
+                "237",
+                "238",
+                "239",
+                "240",
+                "241",
+                "242",
+                "243",
+                "244",
+                "245",
+                "246",
+                "247",
+                "248",
+                "249",
+                "250",
+                "251",
+                "252",
+                "253",
+                "254",
+                "255",
+                "256",
+                "257",
+                "258"
+            ]
+        },
+        "177": {
+            "link": {
+                "name": "Rig_Medium.0",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "joints": [
+                "236",
+                "237",
+                "238",
+                "239",
+                "240",
+                "241",
+                "242",
+                "243",
+                "244",
+                "245",
+                "246",
+                "247",
+                "248",
+                "249",
+                "250",
+                "251",
+                "252",
+                "253",
+                "254",
+                "255",
+                "256",
+                "257",
+                "258"
+            ]
+        },
+        "178": {
+            "link": {
+                "name": "Rig_Medium.1",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "joints": [
+                "236",
+                "237",
+                "238",
+                "239",
+                "240",
+                "241",
+                "242",
+                "243",
+                "244",
+                "245",
+                "246",
+                "247",
+                "248",
+                "249",
+                "250",
+                "251",
+                "252",
+                "253",
+                "254",
+                "255",
+                "256",
+                "257",
+                "258"
+            ]
+        },
+        "179": {
+            "link": {
+                "name": "Rig_Medium.2",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "joints": [
+                "236",
+                "237",
+                "238",
+                "239",
+                "240",
+                "241",
+                "242",
+                "243",
+                "244",
+                "245",
+                "246",
+                "247",
+                "248",
+                "249",
+                "250",
+                "251",
+                "252",
+                "253",
+                "254",
+                "255",
+                "256",
+                "257",
+                "258"
+            ]
+        },
+        "180": {
+            "link": {
+                "name": "Rig_Medium.3",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "joints": [
+                "236",
+                "237",
+                "238",
+                "239",
+                "240",
+                "241",
+                "242",
+                "243",
+                "244",
+                "245",
+                "246",
+                "247",
+                "248",
+                "249",
+                "250",
+                "251",
+                "252",
+                "253",
+                "254",
+                "255",
+                "256",
+                "257",
+                "258"
+            ]
+        },
+        "181": {
+            "link": {
+                "name": "Rig_Medium.4",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "joints": [
+                "236",
+                "237",
+                "238",
+                "239",
+                "240",
+                "241",
+                "242",
+                "243",
+                "244",
+                "245",
+                "246",
+                "247",
+                "248",
+                "249",
+                "250",
+                "251",
+                "252",
+                "253",
+                "254",
+                "255",
+                "256",
+                "257",
+                "258"
+            ]
+        },
+        "182": {
+            "link": {
+                "name": "Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "joints": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        "183": {
+            "link": {
+                "name": "Rig_Medium.0",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "joints": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        "184": {
+            "link": {
+                "name": "Rig_Medium.1",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "joints": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        "185": {
+            "link": {
+                "name": "Rig_Medium.2",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "joints": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        "186": {
+            "link": {
+                "name": "Rig_Medium.3",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "joints": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        "187": {
+            "link": {
+                "name": "Rig_Medium.4",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "joints": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        "188": {
+            "link": {
+                "name": "Rig_Medium",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "joints": [
+                "196",
+                "198",
+                "200",
+                "376",
+                "377",
+                "378",
+                "379",
+                "380",
+                "381",
+                "382",
+                "383",
+                "384",
+                "385",
+                "386",
+                "387",
+                "388",
+                "389",
+                "390",
+                "391",
+                "392",
+                "393",
+                "394",
+                "395"
+            ]
+        },
+        "189": {
+            "link": {
+                "name": "Rig_Medium.0",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "joints": [
+                "196",
+                "198",
+                "200",
+                "376",
+                "377",
+                "378",
+                "379",
+                "380",
+                "381",
+                "382",
+                "383",
+                "384",
+                "385",
+                "386",
+                "387",
+                "388",
+                "389",
+                "390",
+                "391",
+                "392",
+                "393",
+                "394",
+                "395"
+            ]
+        },
+        "190": {
+            "link": {
+                "name": "Rig_Medium.1",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "joints": [
+                "196",
+                "198",
+                "200",
+                "376",
+                "377",
+                "378",
+                "379",
+                "380",
+                "381",
+                "382",
+                "383",
+                "384",
+                "385",
+                "386",
+                "387",
+                "388",
+                "389",
+                "390",
+                "391",
+                "392",
+                "393",
+                "394",
+                "395"
+            ]
+        },
+        "191": {
+            "link": {
+                "name": "Rig_Medium.2",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "joints": [
+                "196",
+                "198",
+                "200",
+                "376",
+                "377",
+                "378",
+                "379",
+                "380",
+                "381",
+                "382",
+                "383",
+                "384",
+                "385",
+                "386",
+                "387",
+                "388",
+                "389",
+                "390",
+                "391",
+                "392",
+                "393",
+                "394",
+                "395"
+            ]
+        },
+        "192": {
+            "link": {
+                "name": "Rig_Medium.3",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "joints": [
+                "196",
+                "198",
+                "200",
+                "376",
+                "377",
+                "378",
+                "379",
+                "380",
+                "381",
+                "382",
+                "383",
+                "384",
+                "385",
+                "386",
+                "387",
+                "388",
+                "389",
+                "390",
+                "391",
+                "392",
+                "393",
+                "394",
+                "395"
+            ]
+        },
+        "193": {
+            "link": {
+                "name": "Rig_Medium.4",
+                "file": "static\\fbx\\Rig_Medium_General.fbx"
+            },
+            "joints": [
+                "196",
+                "198",
+                "200",
+                "376",
+                "377",
+                "378",
+                "379",
+                "380",
+                "381",
+                "382",
+                "383",
+                "384",
+                "385",
+                "386",
+                "387",
+                "388",
+                "389",
+                "390",
+                "391",
+                "392",
+                "393",
+                "394",
+                "395"
+            ]
+        }
+    },
+    "pipelines": {
+        "33": {
+            "link": {
+                "name": "DistanceFieldVector",
+                "file": "default"
+            }
+        },
+        "34": {
+            "link": {
+                "name": "Flat Opaque",
+                "file": "default"
+            }
+        },
+        "35": {
+            "link": {
+                "name": "Flat Opaque Textured",
+                "file": "default"
+            }
+        },
+        "36": {
+            "link": {
+                "name": "MeshVisualizer",
+                "file": "default"
+            }
+        },
+        "37": {
+            "link": {
+                "name": "Phong Opaque",
+                "file": "default"
+            },
+            "features": {
+                "DEPRECATED_LIGHT_ATTENUATION": true,
+                "WITH_EMISSIVE": true
+            }
+        },
+        "38": {
+            "link": {
+                "name": "Phong Opaque Textured",
+                "file": "default"
+            },
+            "features": {
+                "DEPRECATED_LIGHT_ATTENUATION": true,
+                "WITH_EMISSIVE": true
+            }
+        },
+        "39": {
+            "link": {
+                "name": "Foliage",
+                "file": "default"
+            },
+            "features": {
+                "DEPRECATED_LIGHT_ATTENUATION": true
+            }
+        },
+        "40": {
+            "link": {
+                "name": "Particle",
+                "file": "default"
+            }
+        },
+        "219": {
+            "link": {
+                "name": "Depth",
+                "file": "default"
+            }
+        },
+        "222": {
+            "link": {
+                "name": "Physical Opaque",
+                "file": "default"
+            },
+            "features": {
+                "SEPARATE_OCCLUSION_TEXTURE": true
+            }
+        },
+        "223": {
+            "link": {
+                "name": "Physical Opaque Textured",
+                "file": "default"
+            },
+            "features": {
+                "SEPARATE_OCCLUSION_TEXTURE": true
+            }
+        },
+        "226": {
+            "link": {
+                "name": "Text",
+                "file": "default"
+            }
+        },
+        "229": {
+            "link": {
+                "name": "Sky",
+                "file": "default"
+            }
+        },
+        "231": {
+            "link": {
+                "name": "Phong Normalmapped",
+                "file": "default"
+            },
+            "features": {
+                "DEPRECATED_LIGHT_ATTENUATION": true,
+                "WITH_EMISSIVE": true
+            }
+        },
+        "232": {
+            "link": {
+                "name": "Phong Lightmapped",
+                "file": "default"
+            },
+            "features": {
+                "DEPRECATED_LIGHT_ATTENUATION": true,
+                "WITH_EMISSIVE": true
+            }
+        },
+        "248": {
+            "link": {
+                "name": "TileFeedback",
+                "file": "default"
+            }
+        },
+        "249": {
+            "link": {
+                "name": "Color",
+                "file": "default"
+            }
+        },
+        "250": {
+            "link": {
+                "name": "VertexColor",
+                "file": "default"
+            }
+        },
+        "251": {
+            "link": {
+                "name": "AtmosphericSky",
+                "file": "default"
+            }
+        }
+    },
+    "files": {
+        "250": {
+            "fileName": "models/oculus-touch-v2-left.glb",
+            "importerName": "",
+            "colorSpace": "srgb"
+        },
+        "251": {
+            "fileName": "models/oculus-touch-v2-right.glb",
+            "importerName": "",
+            "colorSpace": "srgb"
+        },
+        "252": {
+            "fileName": "models/hand-left.glb",
+            "importerName": "",
+            "colorSpace": "srgb"
+        },
+        "253": {
+            "fileName": "models/hand-right.glb",
+            "importerName": "",
+            "colorSpace": "srgb"
+        },
+        "254": {
+            "fileName": "models/button.glb",
+            "importerName": "",
+            "colorSpace": "srgb"
+        },
+        "255": {
+            "fileName": "models/teleport-indicator.glb",
+            "importerName": "",
+            "colorSpace": "srgb"
+        },
+        "256": {
+            "fileName": "js/player.js",
+            "importerName": ""
+        },
+        "257": {
+            "fileName": "static/fbx/Skeleton_Minion.fbx",
+            "importerName": ""
+        },
+        "258": {
+            "fileName": "static/texture/skeleton_texture.png",
+            "importerName": ""
+        },
+        "259": {
+            "fileName": "static/fbx/Rig_Medium_General.fbx",
+            "importerName": ""
+        },
+        "260": {
+            "fileName": "static/KayKit Forest/Assets/fbx/Tree_3_C_Color1.fbx",
+            "importerName": ""
+        },
+        "261": {
+            "fileName": "static/KayKit Forest/Assets/fbx/forest_texture.png",
+            "importerName": ""
+        },
+        "262": {
+            "fileName": "static/KayKit Forest/Assets/fbx/Rock_3_H_Color1.fbx",
+            "importerName": ""
+        },
+        "263": {
+            "fileName": "static/KayKit Forest/Assets/fbx/Tree_1_A_Color1.fbx",
+            "importerName": ""
+        },
+        "264": {
+            "fileName": "static/KayKit Forest/Assets/fbx/Tree_2_B_Color1.fbx",
+            "importerName": ""
+        },
+        "265": {
+            "fileName": "static/KayKit Forest/Assets/fbx/Tree_4_B_Color1.fbx",
+            "importerName": ""
+        },
+        "266": {
+            "fileName": "static/KayKit Forest/Assets/fbx/Tree_Bare_2_C_Color1.fbx",
+            "importerName": ""
+        },
+        "267": {
+            "fileName": "static/KayKit Forest/Assets/fbx/Tree_Bare_1_C_Color1.fbx",
+            "importerName": ""
+        },
+        "268": {
+            "fileName": "static/KayKit Forest/Assets/fbx/Rock_3_R_Color1.fbx",
+            "importerName": ""
+        },
+        "269": {
+            "fileName": "static/KayKit Forest/Assets/fbx/Rock_3_Q_Color1.fbx",
+            "importerName": ""
+        },
+        "270": {
+            "fileName": "static/KayKit Forest/Assets/fbx/Rock_3_P_Color1.fbx",
+            "importerName": ""
+        },
+        "271": {
+            "fileName": "static/KayKit Forest/Assets/fbx/Rock_3_O_Color1.fbx",
+            "importerName": ""
+        },
+        "272": {
+            "fileName": "static/KayKit Forest/Textures/forest_texture.png",
+            "importerName": ""
+        },
+        "273": {
+            "fileName": "static/sword/sword_2handed.fbx",
+            "importerName": ""
+        },
+        "274": {
+            "fileName": "static/sword/knight_texture.png",
+            "importerName": ""
+        },
+        "275": {
+            "fileName": "js/game-manager.js",
+            "importerName": ""
+        },
+        "276": {
+            "fileName": "js/health.js",
+            "importerName": ""
+        },
+        "277": {
+            "fileName": "static/resources/Sky.jpg",
+            "importerName": ""
+        }
+    },
+    "fonts": {
+        "230": {
+            "link": {
+                "name": "DejaVuSans.ttf",
+                "file": "default"
+            }
+        }
+    },
+    "languages": {},
+    "audioClips": {},
+    "shaderChunks": {
+        "1": {
+            "link": {
+                "name": "lib\\Color.glsl",
+                "file": "default"
+            }
+        },
+        "2": {
+            "link": {
+                "name": "lib\\Compatibility.glsl",
+                "file": "default"
+            }
+        },
+        "3": {
+            "link": {
+                "name": "lib\\CoordinateSystems.glsl",
+                "file": "default"
+            }
+        },
+        "4": {
+            "link": {
+                "name": "lib\\GI.glsl",
+                "file": "default"
+            }
+        },
+        "5": {
+            "link": {
+                "name": "lib\\Inputs.glsl",
+                "file": "default"
+            }
+        },
+        "6": {
+            "link": {
+                "name": "lib\\Lights.glsl",
+                "file": "default"
+            }
+        },
+        "7": {
+            "link": {
+                "name": "lib\\Materials.glsl",
+                "file": "default"
+            }
+        },
+        "8": {
+            "link": {
+                "name": "lib\\Math.glsl",
+                "file": "default"
+            }
+        },
+        "9": {
+            "link": {
+                "name": "lib\\MorphTargets.glsl",
+                "file": "default"
+            }
+        },
+        "10": {
+            "link": {
+                "name": "lib\\Packing.glsl",
+                "file": "default"
+            }
+        },
+        "11": {
+            "link": {
+                "name": "lib\\PhysicalBSDF.glsl",
+                "file": "default"
+            }
+        },
+        "12": {
+            "link": {
+                "name": "lib\\Quaternion.glsl",
+                "file": "default"
+            }
+        },
+        "13": {
+            "link": {
+                "name": "lib\\SkyProcedural.glsl",
+                "file": "default"
+            }
+        },
+        "14": {
+            "link": {
+                "name": "lib\\Slug.frag.glsl",
+                "file": "default"
+            }
+        },
+        "15": {
+            "link": {
+                "name": "lib\\Slug.vert.glsl",
+                "file": "default"
+            }
+        },
+        "16": {
+            "link": {
+                "name": "lib\\Surface.glsl",
+                "file": "default"
+            }
+        },
+        "17": {
+            "link": {
+                "name": "lib\\Textures.glsl",
+                "file": "default"
+            }
+        },
+        "18": {
+            "link": {
+                "name": "lib\\Uniforms.glsl",
+                "file": "default"
+            }
+        }
+    },
+    "morphTargets": {},
+    "particleEffects": {},
+    "probeVolumeScenarios": {},
+    "plugins": {}
+}
